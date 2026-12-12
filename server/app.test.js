@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { once } from 'node:events'
 import http from 'node:http'
 import test from 'node:test'
-import handler, { closeCachedStore } from '../api/[...path].js'
+import handler, { closeCachedStore } from '../api/index.js'
 import { createApp } from './app.js'
 
 const pngSignature = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a])

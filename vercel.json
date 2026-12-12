@@ -3,13 +3,17 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "functions": {
-    "api/[...path].js": {
+    "api/index.js": {
       "includeFiles": "server/catalog-seed.json"
     }
   },
   "rewrites": [
     {
-      "source": "/((?!api(?:/|$)|catalog/|dashboard/|assets/|[^/]+\\.[^/]+$).*)",
+      "source": "/api/(.*)",
+      "destination": "/api/index.js"
+    },
+    {
+      "source": "/(.*)",
       "destination": "/index.html"
     }
   ]
