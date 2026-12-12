@@ -16,6 +16,8 @@ async function withServer(app, run) {
     await new Promise((resolve, reject) => {
       server.close((error) => (error ? reject(error) : resolve()))
     })
+    await app.locals.store.dropDatabase()
+    await app.locals.store.close()
   }
 }
 

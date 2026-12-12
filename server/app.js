@@ -249,10 +249,12 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
   const app = express()
   const activeModel = model || DEFAULT_GEMINI_MODEL
   const activeStore = store || createStore({
-    dbPath: ':memory:',
+    dbName: `closetly_test_${crypto.randomUUID().replace(/-/g, '')}`,
     uploadsDir: path.join(os.tmpdir(), 'closetly-test-uploads'),
     seedInitialProducts: false,
   })
+
+  app.locals.store = activeStore
 
   const parseCookies = (cookieHeader = '') => {
     const cookies = {}
@@ -417,16 +419,16 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
     },
   }))
   app.use(express.json({ limit: '1mb' }))
-  app.use((request, _response, next) => {
+  app.use(async (request, _response, next) => {
     const cookies = parseCookies(request.headers.cookie)
     const userCookieToken = cookies[USER_SESSION_COOKIE_NAME] || ''
     const adminCookieToken = cookies[ADMIN_SESSION_COOKIE_NAME] || ''
     const legacyToken = cookies[SESSION_COOKIE_NAME] || ''
 
-    const userFromCookie = userCookieToken ? activeStore.getUserBySessionToken(userCookieToken) : null
-    const adminFromCookie = adminCookieToken ? activeStore.getUserBySessionToken(adminCookieToken) : null
+    const userFromCookie = userCookieToken ? await activeStore.getUserBySessionToken(userCookieToken) : null
+    const adminFromCookie = adminCookieToken ? await activeStore.getUserBySessionToken(adminCookieToken) : null
     const legacyAccount = (!userFromCookie || !adminFromCookie) && legacyToken
-      ? activeStore.getUserBySessionToken(legacyToken)
+      ? await activeStore.getUserBySessionToken(legacyToken)
       : null
 
     request.userSessionToken = userFromCookie?.role === 'user'
@@ -466,25 +468,25 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
     message: { error: 'Too many authentication attempts. Please wait a few minutes and try again.' },
   })
 
-  app.get('/api/health', (_request, response) => {
+  app.get('/api/health', async (_request, response) => {
     response.json({ status: 'ok', visionConfigured: Boolean(apiKey), model: activeModel })
   })
 
-  app.get('/api/auth/me', (request, response) => {
+  app.get('/api/auth/me', async (request, response) => {
     response.json({
       user: request.userSession || null,
       admin: request.adminSession || null,
     })
   })
 
-  app.post('/api/auth/register', authLimiter, (request, response) => {
+  app.post('/api/auth/register', authLimiter, async (request, response) => {
     const parsed = registerSchema.safeParse(request.body)
     if (!parsed.success) {
       response.status(400).json({ error: parsed.error.issues[0]?.message || 'Invalid registration details.' })
       return
     }
     try {
-      const user = activeStore.registerUser(parsed.data)
+      const user = await activeStore.registerUser(parsed.data)
       response.status(201).json({
         message: 'Account created successfully. Please sign in.',
         user,
@@ -494,19 +496,19 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
     }
   })
 
-  app.post('/api/auth/login', authLimiter, (request, response) => {
+  app.post('/api/auth/login', authLimiter, async (request, response) => {
     const parsed = loginSchema.safeParse(request.body)
     if (!parsed.success) {
       response.status(400).json({ error: parsed.error.issues[0]?.message || 'Enter your email and password.' })
       return
     }
     try {
-      const user = activeStore.authenticateUser(parsed.data)
+      const user = await activeStore.authenticateUser(parsed.data)
       if (user.role === 'admin') {
         response.status(403).json({ error: 'Use the separate Admin Sign In portal to access administrator accounts.' })
         return
       }
-      const session = activeStore.createSession(user.id)
+      const session = await activeStore.createSession(user.id)
       setSessionCookie(response, USER_SESSION_COOKIE_NAME, session.token)
       response.json({ user })
     } catch (error) {
@@ -514,14 +516,14 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
     }
   })
 
-  app.post('/api/auth/admin/register', authLimiter, (request, response) => {
+  app.post('/api/auth/admin/register', authLimiter, async (request, response) => {
     const parsed = adminRegisterSchema.safeParse(request.body)
     if (!parsed.success) {
       response.status(400).json({ error: parsed.error.issues[0]?.message || 'Invalid administrator registration details.' })
       return
     }
     try {
-      const adminUser = activeStore.registerAdmin(parsed.data)
+      const adminUser = await activeStore.registerAdmin(parsed.data)
       response.status(201).json({
         message: 'Admin account created successfully. Please sign in.',
         user: adminUser,
@@ -531,21 +533,21 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
     }
   })
 
-  app.post('/api/auth/admin/login', authLimiter, (request, response) => {
+  app.post('/api/auth/admin/login', authLimiter, async (request, response) => {
     const parsed = loginSchema.safeParse(request.body)
     if (!parsed.success) {
       response.status(400).json({ error: parsed.error.issues[0]?.message || 'Enter your administrator email and password.' })
       return
     }
     try {
-      const adminUser = activeStore.authenticateUser(parsed.data)
+      const adminUser = await activeStore.authenticateUser(parsed.data)
       if (adminUser.role !== 'admin') {
         response.status(403).json({
           error: 'This account does not have administrator permissions (it is a standard User account). Use Admin Sign Up with a separate email, or sign in via User Sign In.',
         })
         return
       }
-      const session = activeStore.createSession(adminUser.id)
+      const session = await activeStore.createSession(adminUser.id)
       setSessionCookie(response, ADMIN_SESSION_COOKIE_NAME, session.token)
       response.json({ user: adminUser })
     } catch (error) {
@@ -553,15 +555,15 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
     }
   })
 
-  app.post('/api/auth/logout', (request, response) => {
+  app.post('/api/auth/logout', async (request, response) => {
     const rawScope = String(request.body?.scope || request.query?.scope || 'all').trim().toLowerCase()
     const scope = rawScope === 'user' || rawScope === 'admin' ? rawScope : 'all'
     if (scope === 'user' || scope === 'all') {
-      if (request.userSessionToken) activeStore.deleteSession(request.userSessionToken)
+      if (request.userSessionToken) await activeStore.deleteSession(request.userSessionToken)
       clearSessionCookie(response, USER_SESSION_COOKIE_NAME)
     }
     if (scope === 'admin' || scope === 'all') {
-      if (request.adminSessionToken) activeStore.deleteSession(request.adminSessionToken)
+      if (request.adminSessionToken) await activeStore.deleteSession(request.adminSessionToken)
       clearSessionCookie(response, ADMIN_SESSION_COOKIE_NAME)
     }
     if (scope === 'all') {
@@ -570,20 +572,20 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
     response.json({ ok: true })
   })
 
-  app.post('/api/auth/admin/logout', (request, response) => {
-    if (request.adminSessionToken) activeStore.deleteSession(request.adminSessionToken)
+  app.post('/api/auth/admin/logout', async (request, response) => {
+    if (request.adminSessionToken) await activeStore.deleteSession(request.adminSessionToken)
     clearSessionCookie(response, ADMIN_SESSION_COOKIE_NAME)
     response.json({ ok: true })
   })
 
-  app.post('/api/auth/forgot-password', authLimiter, (request, response) => {
+  app.post('/api/auth/forgot-password', authLimiter, async (request, response) => {
     const parsed = forgotPasswordSchema.safeParse(request.body)
     if (!parsed.success) {
       response.status(400).json({ error: parsed.error.issues[0]?.message || 'Enter a valid email address.' })
       return
     }
     try {
-      const result = activeStore.requestPasswordReset(parsed.data)
+      const result = await activeStore.requestPasswordReset(parsed.data)
       response.json({
         ok: true,
         message: 'Verification reset code generated. Enter the code below with your new password.',
@@ -595,14 +597,14 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
     }
   })
 
-  app.post('/api/auth/reset-password', authLimiter, (request, response) => {
+  app.post('/api/auth/reset-password', authLimiter, async (request, response) => {
     const parsed = resetPasswordSchema.safeParse(request.body)
     if (!parsed.success) {
       response.status(400).json({ error: parsed.error.issues[0]?.message || 'Enter your reset code and new password.' })
       return
     }
     try {
-      activeStore.resetPassword(parsed.data)
+      await activeStore.resetPassword(parsed.data)
       response.json({
         ok: true,
         message: 'Password updated successfully. Please sign in with your new password.',
@@ -612,22 +614,22 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
     }
   })
 
-  app.patch('/api/profile', requireAuth, (request, response) => {
+  app.patch('/api/profile', requireAuth, async (request, response) => {
     const parsed = profileUpdateSchema.safeParse(request.body)
     if (!parsed.success) {
       response.status(400).json({ error: parsed.error.issues[0]?.message || 'Invalid profile details.' })
       return
     }
     try {
-      const user = activeStore.updateUserProfile(request.user.id, parsed.data)
+      const user = await activeStore.updateUserProfile(request.user.id, parsed.data)
       response.json({ user })
     } catch (error) {
       handleStoreError(response, error)
     }
   })
 
-  app.post('/api/profile/avatar', requireAuth, (request, response) => {
-    productImageUpload.single('avatar')(request, response, (uploadError) => {
+  app.post('/api/profile/avatar', requireAuth, async (request, response) => {
+    productImageUpload.single('avatar')(request, response, async (uploadError) => {
       if (uploadError) {
         response.status(uploadErrorStatus(uploadError)).json({ error: uploadError.message })
         return
@@ -639,7 +641,7 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
       if (!validateImageSignatures([request.file], response)) return
       try {
         const avatarUrl = saveProductImageFile(request.file)
-        const { user, previousAvatarUrl } = activeStore.updateUserAvatar(request.user.id, avatarUrl)
+        const { user, previousAvatarUrl } = await activeStore.updateUserAvatar(request.user.id, avatarUrl)
         if (previousAvatarUrl && previousAvatarUrl !== avatarUrl) {
           removeLocalUploadIfOwned(previousAvatarUrl)
         }
@@ -650,9 +652,9 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
     })
   })
 
-  app.delete('/api/profile/avatar', requireAuth, (request, response) => {
+  app.delete('/api/profile/avatar', requireAuth, async (request, response) => {
     try {
-      const { user, previousAvatarUrl } = activeStore.updateUserAvatar(request.user.id, '')
+      const { user, previousAvatarUrl } = await activeStore.updateUserAvatar(request.user.id, '')
       if (previousAvatarUrl) removeLocalUploadIfOwned(previousAvatarUrl)
       response.json({ user })
     } catch (error) {
@@ -660,83 +662,83 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
     }
   })
 
-  app.get('/api/addresses', requireAuth, (request, response) => {
+  app.get('/api/addresses', requireAuth, async (request, response) => {
     try {
-      response.json({ addresses: activeStore.listAddresses(request.user.id) })
+      response.json({ addresses: await activeStore.listAddresses(request.user.id) })
     } catch (error) {
       handleStoreError(response, error)
     }
   })
 
-  app.post('/api/addresses', requireAuth, (request, response) => {
+  app.post('/api/addresses', requireAuth, async (request, response) => {
     const parsed = addressSchema.safeParse(request.body)
     if (!parsed.success) {
       response.status(400).json({ error: parsed.error.issues[0]?.message || 'Complete all address fields.' })
       return
     }
     try {
-      const result = activeStore.createAddress(request.user.id, parsed.data)
+      const result = await activeStore.createAddress(request.user.id, parsed.data)
       response.status(201).json(result)
     } catch (error) {
       handleStoreError(response, error)
     }
   })
 
-  app.put('/api/addresses/:id', requireAuth, (request, response) => {
+  app.put('/api/addresses/:id', requireAuth, async (request, response) => {
     const parsed = addressSchema.safeParse(request.body)
     if (!parsed.success) {
       response.status(400).json({ error: parsed.error.issues[0]?.message || 'Complete all address fields.' })
       return
     }
     try {
-      const result = activeStore.updateAddress(request.user.id, request.params.id, parsed.data)
+      const result = await activeStore.updateAddress(request.user.id, request.params.id, parsed.data)
       response.json(result)
     } catch (error) {
       handleStoreError(response, error)
     }
   })
 
-  app.patch('/api/addresses/:id/default', requireAuth, (request, response) => {
+  app.patch('/api/addresses/:id/default', requireAuth, async (request, response) => {
     try {
-      const addresses = activeStore.setDefaultAddress(request.user.id, request.params.id)
+      const addresses = await activeStore.setDefaultAddress(request.user.id, request.params.id)
       response.json({ addresses })
     } catch (error) {
       handleStoreError(response, error)
     }
   })
 
-  app.delete('/api/addresses/:id', requireAuth, (request, response) => {
+  app.delete('/api/addresses/:id', requireAuth, async (request, response) => {
     try {
-      const addresses = activeStore.deleteAddress(request.user.id, request.params.id)
+      const addresses = await activeStore.deleteAddress(request.user.id, request.params.id)
       response.json({ deletedId: request.params.id, addresses })
     } catch (error) {
       handleStoreError(response, error)
     }
   })
 
-  app.get('/api/contact', (_request, response) => {
+  app.get('/api/contact', async (_request, response) => {
     try {
-      response.json({ contactInfo: activeStore.getContactInfo() })
+      response.json({ contactInfo: await activeStore.getContactInfo() })
     } catch (error) {
       handleStoreError(response, error)
     }
   })
 
-  app.post('/api/contact', authLimiter, (request, response) => {
+  app.post('/api/contact', authLimiter, async (request, response) => {
     const parsed = contactMessageSchema.safeParse(request.body)
     if (!parsed.success) {
       response.status(400).json({ error: parsed.error.issues[0]?.message || 'Complete all contact form fields.' })
       return
     }
     try {
-      const saved = activeStore.createContactMessage(parsed.data)
+      const saved = await activeStore.createContactMessage(parsed.data)
       response.status(201).json({ ok: true, id: saved.id })
     } catch (error) {
       handleStoreError(response, error)
     }
   })
 
-  app.get('/api/products', (request, response) => {
+  app.get('/api/products', async (request, response) => {
     const includeUnavailable = request.adminSession?.role === 'admin' && request.query?.includeUnavailable === '1'
     const category = String(request.query?.category || '').trim()
     const gender = String(request.query?.gender || '').trim()
@@ -744,16 +746,16 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
     const sort = String(request.query?.sort || 'newest').trim()
     const allowedGenders = request.userSession?.role === 'user' ? allowedGendersForUser(request.userSession.gender) : null
     try {
-      const products = activeStore.listProducts({ includeUnavailable, category, gender, allowedGenders, search, sort })
+      const products = await activeStore.listProducts({ includeUnavailable, category, gender, allowedGenders, search, sort })
       response.json({ products, categories: PRODUCT_CATEGORIES, genders: PRODUCT_GENDERS })
     } catch (error) {
       handleStoreError(response, error)
     }
   })
 
-  app.get('/api/products/:id', (request, response) => {
+  app.get('/api/products/:id', async (request, response) => {
     try {
-      const product = activeStore.getProduct(request.params.id)
+      const product = await activeStore.getProduct(request.params.id)
       if (!product || (!product.isAvailable && request.adminSession?.role !== 'admin')) {
         response.status(404).json({ error: 'Product not found.' })
         return
@@ -764,8 +766,8 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
     }
   })
 
-  app.post('/api/admin/products', requireAdmin, (request, response) => {
-    productImageUpload.single('image')(request, response, (uploadError) => {
+  app.post('/api/admin/products', requireAdmin, async (request, response) => {
+    productImageUpload.single('image')(request, response, async (uploadError) => {
       if (uploadError) {
         response.status(uploadErrorStatus(uploadError)).json({ error: uploadError.message })
         return
@@ -788,7 +790,7 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
       }
 
       try {
-        const product = activeStore.createProduct({ ...validated.data, imageUrl })
+        const product = await activeStore.createProduct({ ...validated.data, imageUrl })
         response.status(201).json({ product })
       } catch (error) {
         handleStoreError(response, error)
@@ -796,13 +798,13 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
     })
   })
 
-  app.put('/api/admin/products/:id', requireAdmin, (request, response) => {
-    productImageUpload.single('image')(request, response, (uploadError) => {
+  app.put('/api/admin/products/:id', requireAdmin, async (request, response) => {
+    productImageUpload.single('image')(request, response, async (uploadError) => {
       if (uploadError) {
         response.status(uploadErrorStatus(uploadError)).json({ error: uploadError.message })
         return
       }
-      const existing = activeStore.getProduct(request.params.id)
+      const existing = await activeStore.getProduct(request.params.id)
       if (!existing) {
         response.status(404).json({ error: 'Product not found.' })
         return
@@ -825,7 +827,7 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
       }
 
       try {
-        const product = activeStore.updateProduct(request.params.id, { ...validated.data, imageUrl })
+        const product = await activeStore.updateProduct(request.params.id, { ...validated.data, imageUrl })
         if (replacedOldLocalImage) removeLocalUploadIfOwned(existing.imageUrl)
         response.json({ product })
       } catch (error) {
@@ -834,9 +836,9 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
     })
   })
 
-  app.delete('/api/admin/products/:id', requireAdmin, (request, response) => {
+  app.delete('/api/admin/products/:id', requireAdmin, async (request, response) => {
     try {
-      const deleted = activeStore.deleteProduct(request.params.id)
+      const deleted = await activeStore.deleteProduct(request.params.id)
       removeLocalUploadIfOwned(deleted.imageUrl)
       response.json({ deletedId: deleted.id })
     } catch (error) {
@@ -844,176 +846,176 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
     }
   })
 
-  app.get('/api/cart', requireAuth, (request, response) => {
+  app.get('/api/cart', requireAuth, async (request, response) => {
     try {
-      response.json(activeStore.getCart(request.user.id))
+      response.json(await activeStore.getCart(request.user.id))
     } catch (error) {
       handleStoreError(response, error)
     }
   })
 
-  app.post('/api/cart', requireAuth, (request, response) => {
+  app.post('/api/cart', requireAuth, async (request, response) => {
     const parsed = cartAddSchema.safeParse(request.body)
     if (!parsed.success) {
       response.status(400).json({ error: parsed.error.issues[0]?.message || 'Select a valid product and size.' })
       return
     }
     try {
-      const cart = activeStore.addToCart(request.user.id, parsed.data)
+      const cart = await activeStore.addToCart(request.user.id, parsed.data)
       response.status(201).json(cart)
     } catch (error) {
       handleStoreError(response, error)
     }
   })
 
-  app.patch('/api/cart/:itemId', requireAuth, (request, response) => {
+  app.patch('/api/cart/:itemId', requireAuth, async (request, response) => {
     const parsed = cartUpdateSchema.safeParse(request.body)
     if (!parsed.success) {
       response.status(400).json({ error: parsed.error.issues[0]?.message || 'Enter a valid quantity.' })
       return
     }
     try {
-      const cart = activeStore.updateCartItem(request.user.id, request.params.itemId, parsed.data.quantity)
+      const cart = await activeStore.updateCartItem(request.user.id, request.params.itemId, parsed.data.quantity)
       response.json(cart)
     } catch (error) {
       handleStoreError(response, error)
     }
   })
 
-  app.delete('/api/cart/:itemId', requireAuth, (request, response) => {
+  app.delete('/api/cart/:itemId', requireAuth, async (request, response) => {
     try {
-      const cart = activeStore.removeCartItem(request.user.id, request.params.itemId)
+      const cart = await activeStore.removeCartItem(request.user.id, request.params.itemId)
       response.json(cart)
     } catch (error) {
       handleStoreError(response, error)
     }
   })
 
-  app.get('/api/wishlist', requireAuth, (request, response) => {
+  app.get('/api/wishlist', requireAuth, async (request, response) => {
     try {
-      const items = activeStore.getWishlist(request.user.id)
+      const items = await activeStore.getWishlist(request.user.id)
       response.json({ items })
     } catch (error) {
       handleStoreError(response, error)
     }
   })
 
-  app.post('/api/wishlist', requireAuth, (request, response) => {
+  app.post('/api/wishlist', requireAuth, async (request, response) => {
     const parsed = wishlistAddSchema.safeParse(request.body)
     if (!parsed.success) {
       response.status(400).json({ error: 'Select a valid product.' })
       return
     }
     try {
-      const items = activeStore.addToWishlist(request.user.id, parsed.data.productId)
+      const items = await activeStore.addToWishlist(request.user.id, parsed.data.productId)
       response.status(201).json({ items })
     } catch (error) {
       handleStoreError(response, error)
     }
   })
 
-  app.delete('/api/wishlist/:productId', requireAuth, (request, response) => {
+  app.delete('/api/wishlist/:productId', requireAuth, async (request, response) => {
     try {
-      const items = activeStore.removeFromWishlist(request.user.id, request.params.productId)
+      const items = await activeStore.removeFromWishlist(request.user.id, request.params.productId)
       response.json({ items })
     } catch (error) {
       handleStoreError(response, error)
     }
   })
 
-  app.get('/api/orders', requireAuth, (request, response) => {
+  app.get('/api/orders', requireAuth, async (request, response) => {
     try {
-      const orders = activeStore.listOrders(request.user.id)
+      const orders = await activeStore.listOrders(request.user.id)
       response.json({ orders })
     } catch (error) {
       handleStoreError(response, error)
     }
   })
 
-  app.post('/api/orders', requireAuth, (request, response) => {
+  app.post('/api/orders', requireAuth, async (request, response) => {
     const parsed = orderCreateSchema.safeParse(request.body)
     if (!parsed.success) {
       response.status(400).json({ error: parsed.error.issues[0]?.message || 'Enter your shipping details.' })
       return
     }
     try {
-      const order = activeStore.createOrder(request.user.id, parsed.data)
+      const order = await activeStore.createOrder(request.user.id, parsed.data)
       response.status(201).json({ order })
     } catch (error) {
       handleStoreError(response, error)
     }
   })
 
-  app.post('/api/orders/:id/cancel', requireAuth, (request, response) => {
+  app.post('/api/orders/:id/cancel', requireAuth, async (request, response) => {
     try {
-      const order = activeStore.cancelOrder(request.user.id, request.params.id)
+      const order = await activeStore.cancelOrder(request.user.id, request.params.id)
       response.json({ order })
     } catch (error) {
       handleStoreError(response, error)
     }
   })
 
-  app.post('/api/orders/:id/reorder', requireAuth, (request, response) => {
+  app.post('/api/orders/:id/reorder', requireAuth, async (request, response) => {
     try {
-      const result = activeStore.reorderOrder(request.user.id, request.params.id)
+      const result = await activeStore.reorderOrder(request.user.id, request.params.id)
       response.json(result)
     } catch (error) {
       handleStoreError(response, error)
     }
   })
 
-  app.get('/api/admin/orders', requireAdmin, (_request, response) => {
+  app.get('/api/admin/orders', requireAdmin, async (_request, response) => {
     try {
-      response.json({ orders: activeStore.listAllOrders() })
+      response.json({ orders: await activeStore.listAllOrders() })
     } catch (error) {
       handleStoreError(response, error)
     }
   })
 
-  app.patch('/api/admin/orders/:id', requireAdmin, (request, response) => {
+  app.patch('/api/admin/orders/:id', requireAdmin, async (request, response) => {
     const parsed = orderStatusSchema.safeParse(request.body)
     if (!parsed.success) {
       response.status(400).json({ error: 'Select a valid order status.' })
       return
     }
     try {
-      const order = activeStore.updateOrderStatus(request.params.id, parsed.data.status)
+      const order = await activeStore.updateOrderStatus(request.params.id, parsed.data.status)
       response.json({ order })
     } catch (error) {
       handleStoreError(response, error)
     }
   })
 
-  app.put('/api/admin/contact', requireAdmin, (request, response) => {
+  app.put('/api/admin/contact', requireAdmin, async (request, response) => {
     const parsed = contactInfoSchema.safeParse(request.body)
     if (!parsed.success) {
       response.status(400).json({ error: parsed.error.issues[0]?.message || 'Enter valid contact details.' })
       return
     }
     try {
-      const contactInfo = activeStore.updateContactInfo(parsed.data)
+      const contactInfo = await activeStore.updateContactInfo(parsed.data)
       response.json({ contactInfo })
     } catch (error) {
       handleStoreError(response, error)
     }
   })
 
-  app.get('/api/admin/users', requireAdmin, (_request, response) => {
+  app.get('/api/admin/users', requireAdmin, async (_request, response) => {
     try {
-      response.json({ users: activeStore.listUsers() })
+      response.json({ users: await activeStore.listUsers() })
     } catch (error) {
       handleStoreError(response, error)
     }
   })
 
-  app.patch('/api/admin/users/:id/role', requireAdmin, (request, response) => {
+  app.patch('/api/admin/users/:id/role', requireAdmin, async (request, response) => {
     const parsed = userRoleSchema.safeParse(request.body)
     if (!parsed.success) {
       response.status(400).json({ error: 'Select a valid account role (user or admin).' })
       return
     }
     try {
-      const updated = activeStore.setUserRoleById(request.params.id, parsed.data.role, request.adminSession.id)
+      const updated = await activeStore.setUserRoleById(request.params.id, parsed.data.role, request.adminSession.id)
       response.json({
         user: updated,
         message: `${updated.email} role updated to ${updated.role}.`,
@@ -1023,7 +1025,7 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
     }
   })
 
-  app.post('/api/vision/analyze', requireAuth, analysisLimiter, (request, response) => {
+  app.post('/api/vision/analyze', requireAuth, analysisLimiter, async (request, response) => {
     if (!apiKey || typeof visionAnalyzer !== 'function') {
       response.status(503).json({
         error: 'Photo recognition is not configured. Add GEMINI_API_KEY to the backend .env file and restart Closetly Plus.',
@@ -1032,7 +1034,7 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
       return
     }
 
-    upload.array('images', MAX_IMAGES_PER_REQUEST)(request, response, (uploadError) => {
+    upload.array('images', MAX_IMAGES_PER_REQUEST)(request, response, async (uploadError) => {
       if (uploadError) {
         response.status(uploadErrorStatus(uploadError)).json({ error: uploadError.message })
         return
@@ -1059,7 +1061,7 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
     })
   })
 
-  app.post('/api/vision/select-best-outfit', requireAuth, analysisLimiter, (request, response) => {
+  app.post('/api/vision/select-best-outfit', requireAuth, analysisLimiter, async (request, response) => {
     if (!apiKey || typeof visionSelector !== 'function') {
       response.status(503).json({
         error: 'Visual AI outfit selection is not configured. Add GEMINI_API_KEY to the backend .env file and restart Closetly Plus.',
@@ -1068,7 +1070,7 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
       return
     }
 
-    compareUpload.array('images', MAX_COMPARE_IMAGES)(request, response, (uploadError) => {
+    compareUpload.array('images', MAX_COMPARE_IMAGES)(request, response, async (uploadError) => {
       if (uploadError) {
         response.status(uploadErrorStatus(uploadError)).json({ error: uploadError.message })
         return
@@ -1119,7 +1121,7 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
     })
   })
 
-  app.post('/api/vision/complete-look', requireAuth, analysisLimiter, (request, response) => {
+  app.post('/api/vision/complete-look', requireAuth, analysisLimiter, async (request, response) => {
     if (!apiKey || typeof completeLookRecommender !== 'function') {
       response.status(503).json({
         error: 'Visual AI Complete Your Look is not configured.',
@@ -1128,7 +1130,7 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
       return
     }
 
-    compareUpload.array('images', 4)(request, response, (uploadError) => {
+    compareUpload.array('images', 4)(request, response, async (uploadError) => {
       if (uploadError) {
         response.status(uploadErrorStatus(uploadError)).json({ error: uploadError.message })
         return
@@ -1158,7 +1160,7 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
       const occasion = String(request.body?.occasion || '').trim().slice(0, 60)
       const season = String(request.body?.season || '').trim().slice(0, 60)
       const allowedGenders = request.userSession?.role === 'user' ? allowedGendersForUser(request.userSession.gender) : null
-      const catalogueProducts = activeStore.listProducts({ includeUnavailable: false, allowedGenders })
+      const catalogueProducts = await activeStore.listProducts({ includeUnavailable: false, allowedGenders })
 
       Promise.resolve()
         .then(() => completeLookRecommender({
@@ -1175,7 +1177,7 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
     })
   })
 
-  app.use('/api', (_request, response) => {
+  app.use('/api', async (_request, response) => {
     response.status(404).json({ error: 'API route not found.' })
   })
 

@@ -16,8 +16,9 @@ const store = createStore({
 })
 
 try {
+  await store.ready
   if (!rawEmail || rawEmail === '--list') {
-    const users = store.listUsers()
+    const users = await store.listUsers()
     console.log('Usage: npm run promote-admin -- <email>')
     console.log('\nRegistered accounts:')
     for (const account of users) {
@@ -25,7 +26,7 @@ try {
     }
     process.exitCode = rawEmail === '--list' ? 0 : 1
   } else {
-    const result = store.promoteUserToAdminByEmail(rawEmail)
+    const result = await store.promoteUserToAdminByEmail(rawEmail)
     if (result.alreadyAdmin) {
       console.log(`Account "${result.user.email}" (${result.user.name}) already has role: admin.`)
     } else {
@@ -38,5 +39,5 @@ try {
   console.error('Promotion failed:', error.message)
   process.exitCode = 1
 } finally {
-  store.close()
+  await store.close()
 }

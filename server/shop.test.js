@@ -13,12 +13,13 @@ async function withLiveApp(run) {
   const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'closetly-shop-test-'))
   const uploadsDir = path.join(tempDir, 'uploads')
   const store = createStore({
-    dbPath: path.join(tempDir, 'test.db'),
+    dbName: path.basename(tempDir).replace(/[^a-zA-Z0-9]/g, '_'),
     uploadsDir,
     adminEmail: 'admin@closetlyplus.com',
     adminPassword: 'TestAdminPassword123!',
     seedInitialProducts: false,
   })
+  await store.ready
   const app = createApp({ store })
   const server = app.listen(0)
   await once(server, 'listening')
@@ -30,7 +31,8 @@ async function withLiveApp(run) {
   } finally {
     server.closeAllConnections()
     await new Promise((resolve, reject) => server.close((error) => (error ? reject(error) : resolve())))
-    store.close()
+    await store.dropDatabase()
+    await store.close()
     fs.rmSync(tempDir, { recursive: true, force: true })
   }
 }
@@ -408,14 +410,14 @@ test('personalizes catalogue by user gender, allows profile updates, and support
 
 test('expanded search phrases, sorting, and repeatable 240+ product database seeding work cleanly', async () => {
   const tempDir = fs.mkdtempSync(path.join(os.tmpdir(), 'closetly-seed-test-'))
-  const dbPath = path.join(tempDir, 'seeded.db')
+  const dbName = path.basename(tempDir).replace(/[^a-zA-Z0-9]/g, '_')
   const uploadsDir = path.join(tempDir, 'uploads')
 
-  const store1 = createStore({ dbPath, uploadsDir, seedInitialProducts: true })
+  const store1 = createStore({ dbName, uploadsDir, seedInitialProducts: true })
   let store2 = null
   try {
     // Admin adds a custom product before simulated restart
-    store1.createProduct({
+    await store1.createProduct({
       name: 'Custom Studio Coat',
       description: 'Existing admin product preserved across restarts.',
       price: 5500,
@@ -426,53 +428,54 @@ test('expanded search phrases, sorting, and repeatable 240+ product database see
       isAvailable: true,
       imageUrl: '/uploads/custom.png',
     })
-    const countAfterFirstSeed = store1.listProducts({ includeUnavailable: true }).length
+    const countAfterFirstSeed = (await store1.listProducts({ includeUnavailable: true })).length
     assert.ok(countAfterFirstSeed >= 241, `Expected 240+ seeded products, got ${countAfterFirstSeed}`)
-    store1.close()
+    await store1.close()
 
     // Simulate server restart: repeatable seeder must not duplicate products or remove existing admin products
-    store2 = createStore({ dbPath, uploadsDir, seedInitialProducts: true })
-    const countAfterRestart = store2.listProducts({ includeUnavailable: true }).length
+    store2 = createStore({ dbName, uploadsDir, seedInitialProducts: true }); await store2.ready
+    const countAfterRestart = (await store2.listProducts({ includeUnavailable: true })).length
     assert.equal(countAfterRestart, countAfterFirstSeed)
-    const allProducts = store2.listProducts({ includeUnavailable: true })
+    const allProducts = await store2.listProducts({ includeUnavailable: true })
     assert.ok(allProducts.some((p) => p.name === 'Custom Studio Coat'))
 
     // Verify requested search queries against seeded catalogue
-    const shirtWomen = store2.listProducts({ search: 'shirt for women' })
+    const shirtWomen = await store2.listProducts({ search: 'shirt for women' })
     assert.ok(shirtWomen.length >= 20)
     assert.ok(shirtWomen.every((p) => p.gender === 'Women' && p.category === 'Shirts'))
 
-    const cropTops = store2.listProducts({ search: 'crop top' })
+    const cropTops = await store2.listProducts({ search: 'crop top' })
     assert.ok(cropTops.length >= 20)
     assert.ok(cropTops.every((p) => p.category === 'Crop Tops'))
 
-    const womenJeans = store2.listProducts({ search: "women's jeans" })
+    const womenJeans = await store2.listProducts({ search: "women's jeans" })
     assert.ok(womenJeans.length >= 20)
     assert.ok(womenJeans.every((p) => p.gender === 'Women' && p.category === 'Jeans'))
 
-    const girlsShoes = store2.listProducts({ search: "girls' shoes" })
+    const girlsShoes = await store2.listProducts({ search: "girls' shoes" })
     assert.ok(girlsShoes.length >= 20)
     assert.ok(girlsShoes.every((p) => p.gender === 'Women' && p.category === 'Shoes' && /girl/i.test(p.name)))
 
-    const longSkirts = store2.listProducts({ search: 'long skirt' })
+    const longSkirts = await store2.listProducts({ search: 'long skirt' })
     assert.ok(longSkirts.length >= 20)
     assert.ok(longSkirts.every((p) => p.category === 'Long Skirts'))
 
-    const girlsSandals = store2.listProducts({ search: 'Girls sandals' })
+    const girlsSandals = await store2.listProducts({ search: 'Girls sandals' })
     assert.ok(girlsSandals.length >= 20)
     assert.ok(girlsSandals.every((p) => p.gender === 'Women' && p.category === 'Sandals'))
 
     // Verify sorting options
-    const asc = store2.listProducts({ category: 'Dresses', sort: 'price_asc' })
+    const asc = await store2.listProducts({ category: 'Dresses', sort: 'price_asc' })
     for (let i = 1; i < asc.length; i += 1) {
       assert.ok(asc[i].price >= asc[i - 1].price)
     }
-    const desc = store2.listProducts({ category: 'Dresses', sort: 'price_desc' })
+    const desc = await store2.listProducts({ category: 'Dresses', sort: 'price_desc' })
     for (let i = 1; i < desc.length; i += 1) {
       assert.ok(desc[i].price <= desc[i - 1].price)
     }
   } finally {
-    try { store1.close() } catch { /* already closed */ }
+    try { await (store2 || store1).dropDatabase() } catch { /* ignore */ }
+    try { await store1.close() } catch { /* already closed */ }
     try { store2?.close() } catch { /* ignore */ }
     try { fs.rmSync(tempDir, { recursive: true, force: true, maxRetries: 5, retryDelay: 50 }) } catch { /* Windows SQLite lock release */ }
   }
@@ -653,7 +656,7 @@ test('allows only owner/admin to promote a single existing user to admin while p
     // Standard user cannot list users or promote themselves
     const forbiddenList = await fetch(`${baseUrl}/api/admin/users`, { headers: { Cookie: ownerUserCookie } })
     assert.equal(forbiddenList.status, 403)
-    const usersBefore = store.listUsers()
+    const usersBefore = await store.listUsers()
     const targetUser = usersBefore.find((u) => u.email === 'owner.gmail@gmail.com')
     const forbiddenPromote = await fetch(`${baseUrl}/api/admin/users/${targetUser.id}/role`, {
       method: 'PATCH',
@@ -698,7 +701,7 @@ test('allows only owner/admin to promote a single existing user to admin while p
     assert.equal(listedEmails.includes('admin@closetlyplus.com'), false)
     assert.equal(listedEmails.includes('e2e.user.9999@example.com'), false)
     assert.equal(listedEmails.includes('bench.9999@gmail.com'), false)
-    assert.equal(store.listUsers({ includeSystemAndTest: true }).some((u) => u.email === 'e2e.user.9999@example.com'), true)
+    assert.equal((await store.listUsers({ includeSystemAndTest: true })).some((u) => u.email === 'e2e.user.9999@example.com'), true)
     const promoteRes = await fetch(`${baseUrl}/api/admin/users/${targetUser.id}/role`, {
       method: 'PATCH',
       headers: { 'Content-Type': 'application/json', Cookie: adminCookie },
@@ -721,11 +724,11 @@ test('allows only owner/admin to promote a single existing user to admin while p
     assert.equal(adminOrders.status, 200)
 
     // Other ordinary users were NOT automatically promoted
-    const regularUser = store.listUsers().find((u) => u.email === 'regular.shopper@gmail.com')
+    const regularUser = (await store.listUsers()).find((u) => u.email === 'regular.shopper@gmail.com')
     assert.equal(regularUser.role, 'user')
 
     // CLI helper also promotes cleanly and preserves existing records
-    const cliResult = store.promoteUserToAdminByEmail('regular.shopper@gmail.com')
+    const cliResult = await store.promoteUserToAdminByEmail('regular.shopper@gmail.com')
     assert.equal(cliResult.alreadyAdmin, false)
     assert.equal(cliResult.user.role, 'admin')
   })
