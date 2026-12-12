@@ -1,0 +1,5092 @@
+[
+  {
+    "name": "Turtle Check Men Navy Blue Shirt",
+    "description": "Turtle Check Men Navy Blue Shirt in a navy blue finish, tailored for fall wear and casual styling.",
+    "price": 1599,
+    "gender": "Men",
+    "category": "Shirts",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 10,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_men/15970.jpg"
+  },
+  {
+    "name": "Peter England Men Party Blue Jeans",
+    "description": "Peter England Men Party Blue Jeans in a blue finish, tailored for summer wear and casual styling.",
+    "price": 3999,
+    "gender": "Men",
+    "category": "Jeans",
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "stock": 8,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_men/39386.jpg"
+  },
+  {
+    "name": "Titan Women Silver Watch",
+    "description": "Titan Women Silver Watch in a silver finish, tailored for winter wear and casual styling.",
+    "price": 4749,
+    "gender": "Unisex",
+    "category": "Watches",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 13,
+    "isAvailable": true,
+    "imageUrl": "/catalog/watches_unisex/59263.jpg"
+  },
+  {
+    "name": "Puma Men Grey T-shirt",
+    "description": "Puma Men Grey T-shirt in a grey finish, tailored for summer wear and casual styling.",
+    "price": 849,
+    "gender": "Men",
+    "category": "T-shirts",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 17,
+    "isAvailable": true,
+    "imageUrl": "/catalog/tshirts_men/53759.jpg"
+  },
+  {
+    "name": "Inkfruit Mens Chain Reaction T-shirt",
+    "description": "Inkfruit Mens Chain Reaction T-shirt in a grey finish, tailored for summer wear and casual styling.",
+    "price": 999,
+    "gender": "Men",
+    "category": "T-shirts",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 10,
+    "isAvailable": true,
+    "imageUrl": "/catalog/tshirts_men/1855.jpg"
+  },
+  {
+    "name": "Fabindia Men Striped Green Shirt",
+    "description": "Fabindia Men Striped Green Shirt in a green finish, tailored for summer wear and ethnic styling.",
+    "price": 1799,
+    "gender": "Men",
+    "category": "Shirts",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 16,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_men/30805.jpg"
+  },
+  {
+    "name": "Jealous 21 Women Purple Shirt",
+    "description": "Jealous 21 Women Purple Shirt in a purple finish, tailored for summer wear and casual styling.",
+    "price": 1849,
+    "gender": "Women",
+    "category": "Shirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 20,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_women/26960.jpg"
+  },
+  {
+    "name": "Skagen Men Black Watch",
+    "description": "Skagen Men Black Watch in a black finish, tailored for winter wear and casual styling.",
+    "price": 5249,
+    "gender": "Unisex",
+    "category": "Watches",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 6,
+    "isAvailable": true,
+    "imageUrl": "/catalog/watches_unisex/30039.jpg"
+  },
+  {
+    "name": "Boys' Puma Future Cat Remix SF Black Casual Shoes",
+    "description": "Boys' Puma Future Cat Remix SF Black Casual Shoes in a black finish, tailored for summer wear and casual styling.",
+    "price": 1849,
+    "gender": "Men",
+    "category": "Shoes",
+    "sizes": [
+      "UK 5",
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "stock": 12,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_boys/9204.jpg"
+  },
+  {
+    "name": "Fossil Women Black Huarache Weave Belt",
+    "description": "Fossil Women Black Huarache Weave Belt in a black finish, tailored for summer wear and casual styling.",
+    "price": 1099,
+    "gender": "Unisex",
+    "category": "Belts",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 15,
+    "isAvailable": true,
+    "imageUrl": "/catalog/belts_unisex/48123.jpg"
+  },
+  {
+    "name": "Murcia Women Blue Handbag",
+    "description": "Murcia Women Blue Handbag in a blue finish, tailored for summer wear and casual styling.",
+    "price": 3449,
+    "gender": "Women",
+    "category": "Bags",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 11,
+    "isAvailable": true,
+    "imageUrl": "/catalog/handbags_women/47957.jpg"
+  },
+  {
+    "name": "Reid & Taylor Men Check Purple Shirts",
+    "description": "Reid & Taylor Men Check Purple Shirts in a purple finish, tailored for fall wear and formal styling.",
+    "price": 1949,
+    "gender": "Men",
+    "category": "Shirts",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 15,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_men/12369.jpg"
+  },
+  {
+    "name": "Police Men Black Dial Watch PL12889JVSB",
+    "description": "Police Men Black Dial Watch PL12889JVSB in a black finish, tailored for winter wear and casual styling.",
+    "price": 5749,
+    "gender": "Unisex",
+    "category": "Watches",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 6,
+    "isAvailable": true,
+    "imageUrl": "/catalog/watches_unisex/29928.jpg"
+  },
+  {
+    "name": "Baggit Women Brown Handbag",
+    "description": "Baggit Women Brown Handbag in a brown finish, tailored for summer wear and casual styling.",
+    "price": 3749,
+    "gender": "Women",
+    "category": "Bags",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 10,
+    "isAvailable": true,
+    "imageUrl": "/catalog/handbags_women/47359.jpg"
+  },
+  {
+    "name": "CASIO G-Shock Men Black Digital Watch G-7710-1DR G223",
+    "description": "CASIO G-Shock Men Black Digital Watch G-7710-1DR G223 in a black finish, tailored for winter wear and casual styling.",
+    "price": 6249,
+    "gender": "Unisex",
+    "category": "Watches",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 20,
+    "isAvailable": true,
+    "imageUrl": "/catalog/watches_unisex/17429.jpg"
+  },
+  {
+    "name": "Boys' Buckaroo Flores Black Formal Shoes",
+    "description": "Boys' Buckaroo Flores Black Formal Shoes in a black finish, tailored for winter wear and formal styling.",
+    "price": 2199,
+    "gender": "Men",
+    "category": "Shoes",
+    "sizes": [
+      "UK 5",
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "stock": 9,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_boys/9036.jpg"
+  },
+  {
+    "name": "Pitaraa Women Bronze Beaded Bracelet",
+    "description": "Pitaraa Women Bronze Beaded Bracelet in a bronze finish, tailored for winter wear and casual styling.",
+    "price": 1449,
+    "gender": "Women",
+    "category": "Bracelets",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 23,
+    "isAvailable": true,
+    "imageUrl": "/catalog/bracelets_women/48311.jpg"
+  },
+  {
+    "name": "Fila Men's Round Neck Navy Blue T-shirt",
+    "description": "Fila Men's Round Neck Navy Blue T-shirt in a navy blue finish, tailored for fall wear and sports styling.",
+    "price": 1099,
+    "gender": "Men",
+    "category": "T-shirts",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 10,
+    "isAvailable": true,
+    "imageUrl": "/catalog/tshirts_men/7990.jpg"
+  },
+  {
+    "name": "Murcia Women Casual Brown Handbag",
+    "description": "Murcia Women Casual Brown Handbag in a brown finish, tailored for winter wear and casual styling.",
+    "price": 4099,
+    "gender": "Women",
+    "category": "Bags",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 11,
+    "isAvailable": true,
+    "imageUrl": "/catalog/handbags_women/21977.jpg"
+  },
+  {
+    "name": "John Players Men Navy Blue Shirt",
+    "description": "John Players Men Navy Blue Shirt in a navy blue finish, tailored for summer wear and formal styling.",
+    "price": 2149,
+    "gender": "Men",
+    "category": "Shirts",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 9,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_men/37812.jpg"
+  },
+  {
+    "name": "John Players Men Brown Shirt",
+    "description": "John Players Men Brown Shirt in a brown finish, tailored for summer wear and casual styling.",
+    "price": 2349,
+    "gender": "Men",
+    "category": "Shirts",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 17,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_men/56825.jpg"
+  },
+  {
+    "name": "Boys' Gas Europa White Shoes",
+    "description": "Boys' Gas Europa White Shoes in a white finish, tailored for winter wear and casual styling.",
+    "price": 2549,
+    "gender": "Men",
+    "category": "Shoes",
+    "sizes": [
+      "UK 5",
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "stock": 22,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_boys/39988.jpg"
+  },
+  {
+    "name": "Girls' Carlton London Black & Gold Toned Flats",
+    "description": "Girls' Carlton London Black & Gold Toned Flats in a black finish, tailored for winter wear and casual styling.",
+    "price": 2049,
+    "gender": "Women",
+    "category": "Shoes",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 17,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_girls/59051.jpg"
+  },
+  {
+    "name": "Rocky S Women White Handbag",
+    "description": "Rocky S Women White Handbag in a white finish, tailored for summer wear and casual styling.",
+    "price": 4399,
+    "gender": "Women",
+    "category": "Bags",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 22,
+    "isAvailable": true,
+    "imageUrl": "/catalog/handbags_women/58183.jpg"
+  },
+  {
+    "name": "Kiara Women Teal Handbag",
+    "description": "Kiara Women Teal Handbag in a teal finish, tailored for summer wear and casual styling.",
+    "price": 4749,
+    "gender": "Women",
+    "category": "Bags",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 6,
+    "isAvailable": true,
+    "imageUrl": "/catalog/handbags_women/29742.jpg"
+  },
+  {
+    "name": "Fossil Women Copper Chronograph Watch CH2589",
+    "description": "Fossil Women Copper Chronograph Watch CH2589 in a copper finish, tailored for winter wear and casual styling.",
+    "price": 6749,
+    "gender": "Unisex",
+    "category": "Watches",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 16,
+    "isAvailable": true,
+    "imageUrl": "/catalog/watches_unisex/51658.jpg"
+  },
+  {
+    "name": "Peter England Men Formal Black Belt",
+    "description": "Peter England Men Formal Black Belt in a black finish, tailored for fall wear and formal styling.",
+    "price": 1249,
+    "gender": "Unisex",
+    "category": "Belts",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 20,
+    "isAvailable": true,
+    "imageUrl": "/catalog/belts_unisex/18839.jpg"
+  },
+  {
+    "name": "Girls' Catwalk Leather Brown Flats",
+    "description": "Girls' Catwalk Leather Brown Flats in a brown finish, tailored for winter wear and casual styling.",
+    "price": 2349,
+    "gender": "Women",
+    "category": "Shoes",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 15,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_girls/2886.jpg"
+  },
+  {
+    "name": "Maxima Ssteele Men Off White Watch",
+    "description": "Maxima Ssteele Men Off White Watch in a off white finish, tailored for winter wear and casual styling.",
+    "price": 2499,
+    "gender": "Unisex",
+    "category": "Watches",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 7,
+    "isAvailable": true,
+    "imageUrl": "/catalog/watches_unisex/23278.jpg"
+  },
+  {
+    "name": "Boys' Nike Incinerate MSL White Blue Shoe",
+    "description": "Boys' Nike Incinerate MSL White Blue Shoe in a white finish, tailored for fall wear and sports styling.",
+    "price": 2849,
+    "gender": "Men",
+    "category": "Shoes",
+    "sizes": [
+      "UK 5",
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "stock": 15,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_boys/3168.jpg"
+  },
+  {
+    "name": "John Miller Men Stripes White Red Shirts",
+    "description": "John Miller Men Stripes White Red Shirts in a red finish, tailored for fall wear and formal styling.",
+    "price": 2549,
+    "gender": "Men",
+    "category": "Shirts",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 23,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_men/9452.jpg"
+  },
+  {
+    "name": "Baggit Women Hood Dabang Black Belt",
+    "description": "Baggit Women Hood Dabang Black Belt in a black finish, tailored for summer wear and casual styling.",
+    "price": 1349,
+    "gender": "Unisex",
+    "category": "Belts",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 20,
+    "isAvailable": true,
+    "imageUrl": "/catalog/belts_unisex/38402.jpg"
+  },
+  {
+    "name": "Maxima Women White Dial Watch",
+    "description": "Maxima Women White Dial Watch in a white finish, tailored for winter wear and casual styling.",
+    "price": 2999,
+    "gender": "Unisex",
+    "category": "Watches",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 8,
+    "isAvailable": true,
+    "imageUrl": "/catalog/watches_unisex/44984.jpg"
+  },
+  {
+    "name": "Boys' Clarks Hang Work Leather Black Formal Shoes",
+    "description": "Boys' Clarks Hang Work Leather Black Formal Shoes in a black finish, tailored for fall wear and formal styling.",
+    "price": 3199,
+    "gender": "Men",
+    "category": "Shoes",
+    "sizes": [
+      "UK 5",
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "stock": 8,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_boys/10268.jpg"
+  },
+  {
+    "name": "Boys' Arrow Black Formal Shoes",
+    "description": "Boys' Arrow Black Formal Shoes in a black finish, tailored for summer wear and formal styling.",
+    "price": 3549,
+    "gender": "Men",
+    "category": "Shoes",
+    "sizes": [
+      "UK 5",
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "stock": 20,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_boys/59435.jpg"
+  },
+  {
+    "name": "Puma Men's Stripe Polo Black T-shirt",
+    "description": "Puma Men's Stripe Polo Black T-shirt in a black finish, tailored for summer wear and casual styling.",
+    "price": 1199,
+    "gender": "Men",
+    "category": "T-shirts",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 20,
+    "isAvailable": true,
+    "imageUrl": "/catalog/tshirts_men/5891.jpg"
+  },
+  {
+    "name": "Gini and Jony Boy's Kaleb White Brown Kidswear",
+    "description": "Gini and Jony Boy's Kaleb White Brown Kidswear in a white finish, tailored for summer wear and casual styling.",
+    "price": 2749,
+    "gender": "Men",
+    "category": "Shirts",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 17,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_men/4943.jpg"
+  },
+  {
+    "name": "Carrera Men Dial steel finish strap Silver Watches",
+    "description": "Carrera Men Dial steel finish strap Silver Watches in a silver finish, tailored for winter wear and casual styling.",
+    "price": 3499,
+    "gender": "Unisex",
+    "category": "Watches",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 19,
+    "isAvailable": true,
+    "imageUrl": "/catalog/watches_unisex/11188.jpg"
+  },
+  {
+    "name": "Wrangler Men Motor Rider Red T-Shirts",
+    "description": "Wrangler Men Motor Rider Red T-Shirts in a red finish, tailored for fall wear and casual styling.",
+    "price": 1299,
+    "gender": "Men",
+    "category": "T-shirts",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 12,
+    "isAvailable": true,
+    "imageUrl": "/catalog/tshirts_men/10866.jpg"
+  },
+  {
+    "name": "Puma Men Scribble Black Tshirts",
+    "description": "Puma Men Scribble Black Tshirts in a black finish, tailored for fall wear and casual styling.",
+    "price": 1399,
+    "gender": "Men",
+    "category": "T-shirts",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 15,
+    "isAvailable": true,
+    "imageUrl": "/catalog/tshirts_men/15528.jpg"
+  },
+  {
+    "name": "CASIO EDIFICE Men Black Dial Chronograph Watch ED60",
+    "description": "CASIO EDIFICE Men Black Dial Chronograph Watch ED60 in a black finish, tailored for winter wear and casual styling.",
+    "price": 3999,
+    "gender": "Unisex",
+    "category": "Watches",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 18,
+    "isAvailable": true,
+    "imageUrl": "/catalog/watches_unisex/45258.jpg"
+  },
+  {
+    "name": "French Connection Women Beige Handbag",
+    "description": "French Connection Women Beige Handbag in a beige finish, tailored for summer wear and casual styling.",
+    "price": 1999,
+    "gender": "Women",
+    "category": "Bags",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 22,
+    "isAvailable": true,
+    "imageUrl": "/catalog/handbags_women/42841.jpg"
+  },
+  {
+    "name": "Boys' Timberland Black Casual Shoes",
+    "description": "Boys' Timberland Black Casual Shoes in a black finish, tailored for fall wear and casual styling.",
+    "price": 3849,
+    "gender": "Men",
+    "category": "Shoes",
+    "sizes": [
+      "UK 5",
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "stock": 10,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_boys/22198.jpg"
+  },
+  {
+    "name": "Boys' Vans Classic Slip-On Purple & Black Shoes",
+    "description": "Boys' Vans Classic Slip-On Purple & Black Shoes in a purple finish, tailored for summer wear and casual styling.",
+    "price": 4199,
+    "gender": "Men",
+    "category": "Shoes",
+    "sizes": [
+      "UK 5",
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "stock": 23,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_boys/29570.jpg"
+  },
+  {
+    "name": "Boys' ADIDAS Lowell White Silver Shoe",
+    "description": "Boys' ADIDAS Lowell White Silver Shoe in a white finish, tailored for summer wear and sports styling.",
+    "price": 4549,
+    "gender": "Men",
+    "category": "Shoes",
+    "sizes": [
+      "UK 5",
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "stock": 16,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_boys/6628.jpg"
+  },
+  {
+    "name": "Boys' ID Red Shoes",
+    "description": "Boys' ID Red Shoes in a red finish, tailored for fall wear and casual styling.",
+    "price": 1699,
+    "gender": "Men",
+    "category": "Shoes",
+    "sizes": [
+      "UK 5",
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "stock": 21,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_boys/26538.jpg"
+  },
+  {
+    "name": "Peperone Women Black & White Handbag",
+    "description": "Peperone Women Black & White Handbag in a black finish, tailored for summer wear and casual styling.",
+    "price": 2299,
+    "gender": "Women",
+    "category": "Bags",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 9,
+    "isAvailable": true,
+    "imageUrl": "/catalog/handbags_women/35913.jpg"
+  },
+  {
+    "name": "Boys' Vans Khaki Shoes",
+    "description": "Boys' Vans Khaki Shoes in a khaki finish, tailored for summer wear and casual styling.",
+    "price": 2049,
+    "gender": "Men",
+    "category": "Shoes",
+    "sizes": [
+      "UK 5",
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "stock": 13,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_boys/49495.jpg"
+  },
+  {
+    "name": "Indigo Nation Men Reversible Bling Pink Shirts",
+    "description": "Indigo Nation Men Reversible Bling Pink Shirts in a pink finish, tailored for fall wear and casual styling.",
+    "price": 2899,
+    "gender": "Men",
+    "category": "Shirts",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 21,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_men/9660.jpg"
+  },
+  {
+    "name": "Manchester United Men Solid Red Tshirt",
+    "description": "Manchester United Men Solid Red Tshirt in a red finish, tailored for fall wear and casual styling.",
+    "price": 1549,
+    "gender": "Men",
+    "category": "T-shirts",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 9,
+    "isAvailable": true,
+    "imageUrl": "/catalog/tshirts_men/18237.jpg"
+  },
+  {
+    "name": "Girls' Rocia Black Flats",
+    "description": "Girls' Rocia Black Flats in a black finish, tailored for winter wear and casual styling.",
+    "price": 2649,
+    "gender": "Women",
+    "category": "Shoes",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 22,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_girls/54118.jpg"
+  },
+  {
+    "name": "Girls' Catwalk Leather Flats",
+    "description": "Girls' Catwalk Leather Flats in a brown finish, tailored for winter wear and casual styling.",
+    "price": 2949,
+    "gender": "Women",
+    "category": "Shoes",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 7,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_girls/2872.jpg"
+  },
+  {
+    "name": "Mineral Women Green Top Crop Top",
+    "description": "Mineral Women Green Top Crop Top in a green finish, tailored for summer wear and casual styling.",
+    "price": 1399,
+    "gender": "Women",
+    "category": "Crop Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 15,
+    "isAvailable": true,
+    "imageUrl": "/catalog/crop_tops_women/49653.jpg"
+  },
+  {
+    "name": "Girls' Crocs Dora Boots Pink Sandals",
+    "description": "Girls' Crocs Dora Boots Pink Sandals in a pink finish, tailored for fall wear and casual styling.",
+    "price": 1999,
+    "gender": "Women",
+    "category": "Sandals",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 12,
+    "isAvailable": true,
+    "imageUrl": "/catalog/sandals_girls/8574.jpg"
+  },
+  {
+    "name": "United Colors of Benetton Men Solid Pink Polo T-shirts",
+    "description": "United Colors of Benetton Men Solid Pink Polo T-shirts in a pink finish, tailored for summer wear and casual styling.",
+    "price": 1649,
+    "gender": "Men",
+    "category": "T-shirts",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 18,
+    "isAvailable": true,
+    "imageUrl": "/catalog/tshirts_men/13419.jpg"
+  },
+  {
+    "name": "Lucera Women Silver Pendant",
+    "description": "Lucera Women Silver Pendant in a silver finish, tailored for summer wear and casual styling.",
+    "price": 1799,
+    "gender": "Women",
+    "category": "Necklaces",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 7,
+    "isAvailable": true,
+    "imageUrl": "/catalog/necklaces_women/48781.jpg"
+  },
+  {
+    "name": "Maxima Men White Dial Analog Chronograph Watch",
+    "description": "Maxima Men White Dial Analog Chronograph Watch in a white finish, tailored for winter wear and casual styling.",
+    "price": 4499,
+    "gender": "Unisex",
+    "category": "Watches",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 21,
+    "isAvailable": true,
+    "imageUrl": "/catalog/watches_unisex/44970.jpg"
+  },
+  {
+    "name": "Boys' Puma Axis White & Grey Sports Shoes",
+    "description": "Boys' Puma Axis White & Grey Sports Shoes in a white finish, tailored for summer wear and sports styling.",
+    "price": 2349,
+    "gender": "Men",
+    "category": "Shoes",
+    "sizes": [
+      "UK 5",
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "stock": 21,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_boys/33822.jpg"
+  },
+  {
+    "name": "Tonga Women Maroon Top Crop Top",
+    "description": "Tonga Women Maroon Top Crop Top in a off white finish, tailored for summer wear and casual styling.",
+    "price": 1499,
+    "gender": "Women",
+    "category": "Crop Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 22,
+    "isAvailable": true,
+    "imageUrl": "/catalog/crop_tops_women/58513.jpg"
+  },
+  {
+    "name": "ADIDAS Men's Twelve Faster T-shirt",
+    "description": "ADIDAS Men's Twelve Faster T-shirt in a black finish, tailored for summer wear and casual styling.",
+    "price": 699,
+    "gender": "Men",
+    "category": "T-shirts",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 9,
+    "isAvailable": true,
+    "imageUrl": "/catalog/tshirts_men/5865.jpg"
+  },
+  {
+    "name": "Arrow Woman Women Blue Dress",
+    "description": "Arrow Woman Women Blue Dress in a blue finish, tailored for summer wear and casual styling.",
+    "price": 3349,
+    "gender": "Women",
+    "category": "Dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 14,
+    "isAvailable": true,
+    "imageUrl": "/catalog/dresses_women/39716.jpg"
+  },
+  {
+    "name": "Indigo Nation Men Printed Black T-shirt",
+    "description": "Indigo Nation Men Printed Black T-shirt in a black finish, tailored for summer wear and casual styling.",
+    "price": 799,
+    "gender": "Men",
+    "category": "T-shirts",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 7,
+    "isAvailable": true,
+    "imageUrl": "/catalog/tshirts_men/29584.jpg"
+  },
+  {
+    "name": "Urban Yoga Women Blue  With Leggings Short Skirt",
+    "description": "Urban Yoga Women Blue  With Leggings Short Skirt in a blue finish, tailored for summer wear and sports styling.",
+    "price": 2349,
+    "gender": "Women",
+    "category": "Short Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 22,
+    "isAvailable": true,
+    "imageUrl": "/catalog/short_skirts_women/28456.jpg"
+  },
+  {
+    "name": "Boys' Nike Air Rift MTR White Casual Shoe",
+    "description": "Boys' Nike Air Rift MTR White Casual Shoe in a white finish, tailored for fall wear and casual styling.",
+    "price": 2699,
+    "gender": "Men",
+    "category": "Shoes",
+    "sizes": [
+      "UK 5",
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "stock": 21,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_boys/19311.jpg"
+  },
+  {
+    "name": "Boys' ADIDAS White Corona Sports Shoes",
+    "description": "Boys' ADIDAS White Corona Sports Shoes in a white finish, tailored for summer wear and sports styling.",
+    "price": 3049,
+    "gender": "Men",
+    "category": "Shoes",
+    "sizes": [
+      "UK 5",
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "stock": 14,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_boys/42089.jpg"
+  },
+  {
+    "name": "Boys' Vans Blue Era Scilla Plaid Shoes",
+    "description": "Boys' Vans Blue Era Scilla Plaid Shoes in a blue finish, tailored for summer wear and casual styling.",
+    "price": 3349,
+    "gender": "Men",
+    "category": "Shoes",
+    "sizes": [
+      "UK 5",
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "stock": 9,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_boys/49461.jpg"
+  },
+  {
+    "name": "Boys' Fila Destiny Grey Sports Shoes",
+    "description": "Boys' Fila Destiny Grey Sports Shoes in a grey finish, tailored for fall wear and sports styling.",
+    "price": 3699,
+    "gender": "Men",
+    "category": "Shoes",
+    "sizes": [
+      "UK 5",
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "stock": 11,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_boys/23882.jpg"
+  },
+  {
+    "name": "Boys' ADIDAS Blue Chill Sports Shoes",
+    "description": "Boys' ADIDAS Blue Chill Sports Shoes in a blue finish, tailored for summer wear and sports styling.",
+    "price": 4049,
+    "gender": "Men",
+    "category": "Shoes",
+    "sizes": [
+      "UK 5",
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "stock": 23,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_boys/34835.jpg"
+  },
+  {
+    "name": "Turtle Check Men Yellow Shirt",
+    "description": "Turtle Check Men Yellow Shirt in a yellow finish, tailored for fall wear and casual styling.",
+    "price": 3099,
+    "gender": "Men",
+    "category": "Shirts",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 12,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_men/15984.jpg"
+  },
+  {
+    "name": "Girls' Catwalk Gun Metal Grey Heels",
+    "description": "Girls' Catwalk Gun Metal Grey Heels in a grey finish, tailored for winter wear and casual styling.",
+    "price": 3249,
+    "gender": "Women",
+    "category": "Shoes",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 16,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_girls/11518.jpg"
+  },
+  {
+    "name": "U.S. Polo Assn. Men White & Navy Blue Shirt",
+    "description": "U.S. Polo Assn. Men White & Navy Blue Shirt in a white finish, tailored for fall wear and casual styling.",
+    "price": 1499,
+    "gender": "Men",
+    "category": "Shirts",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 20,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_men/59297.jpg"
+  },
+  {
+    "name": "Scullers For Her Charcoal Blazer",
+    "description": "Scullers For Her Charcoal Blazer in a charcoal finish, tailored for summer wear and formal styling.",
+    "price": 3999,
+    "gender": "Women",
+    "category": "Jackets",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 6,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jackets_women/27846.jpg"
+  },
+  {
+    "name": "Jealous 21 Women Black Jeans",
+    "description": "Jealous 21 Women Black Jeans in a black finish, tailored for summer wear and casual styling.",
+    "price": 2149,
+    "gender": "Women",
+    "category": "Jeans",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "stock": 18,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_women/26994.jpg"
+  },
+  {
+    "name": "Fabindia Women Blue Silk Sling Bag",
+    "description": "Fabindia Women Blue Silk Sling Bag in a blue finish, tailored for summer wear and casual styling.",
+    "price": 2649,
+    "gender": "Women",
+    "category": "Bags",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 18,
+    "isAvailable": true,
+    "imageUrl": "/catalog/handbags_women/31923.jpg"
+  },
+  {
+    "name": "Girls' Carlton London Silver Wedge Sandal",
+    "description": "Girls' Carlton London Silver Wedge Sandal in a silver finish, tailored for spring wear and casual styling.",
+    "price": 3549,
+    "gender": "Women",
+    "category": "Shoes",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 11,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_girls/2618.jpg"
+  },
+  {
+    "name": "Rocky S Women Brown Handbag",
+    "description": "Rocky S Women Brown Handbag in a brown finish, tailored for summer wear and casual styling.",
+    "price": 2949,
+    "gender": "Women",
+    "category": "Bags",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 13,
+    "isAvailable": true,
+    "imageUrl": "/catalog/handbags_women/58177.jpg"
+  },
+  {
+    "name": "Girls' Portia Copper-Toned & Brown Sandals",
+    "description": "Girls' Portia Copper-Toned & Brown Sandals in a copper finish, tailored for winter wear and casual styling.",
+    "price": 3849,
+    "gender": "Women",
+    "category": "Shoes",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 16,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_girls/47530.jpg"
+  },
+  {
+    "name": "Boys' Nike Air Relentless 2 MSL White Sports Shoes",
+    "description": "Boys' Nike Air Relentless 2 MSL White Sports Shoes in a white finish, tailored for summer wear and sports styling.",
+    "price": 4349,
+    "gender": "Men",
+    "category": "Shoes",
+    "sizes": [
+      "UK 5",
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "stock": 15,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_boys/42042.jpg"
+  },
+  {
+    "name": "Boys' ADIDAS Black Anzo Breeze Casual Shoes",
+    "description": "Boys' ADIDAS Black Anzo Breeze Casual Shoes in a black finish, tailored for fall wear and casual styling.",
+    "price": 4699,
+    "gender": "Men",
+    "category": "Shoes",
+    "sizes": [
+      "UK 5",
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "stock": 23,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_boys/23849.jpg"
+  },
+  {
+    "name": "Girls' Rocia Black Heels",
+    "description": "Girls' Rocia Black Heels in a black finish, tailored for winter wear and casual styling.",
+    "price": 4149,
+    "gender": "Women",
+    "category": "Shoes",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 10,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_girls/54127.jpg"
+  },
+  {
+    "name": "Boys' Numero Uno White Casual Shoes",
+    "description": "Boys' Numero Uno White Casual Shoes in a white finish, tailored for fall wear and casual styling.",
+    "price": 1849,
+    "gender": "Men",
+    "category": "Shoes",
+    "sizes": [
+      "UK 5",
+      "UK 6",
+      "UK 7",
+      "UK 8",
+      "UK 9",
+      "UK 10"
+    ],
+    "stock": 13,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_boys/24250.jpg"
+  },
+  {
+    "name": "Girls' Skechers Green Shoe",
+    "description": "Girls' Skechers Green Shoe in a green finish, tailored for winter wear and casual styling.",
+    "price": 1599,
+    "gender": "Women",
+    "category": "Shoes",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 12,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_girls/4140.jpg"
+  },
+  {
+    "name": "Girls' Catwalk Brown Sandals",
+    "description": "Girls' Catwalk Brown Sandals in a brown finish, tailored for winter wear and casual styling.",
+    "price": 1899,
+    "gender": "Women",
+    "category": "Shoes",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 9,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_girls/53130.jpg"
+  },
+  {
+    "name": "Kiara Women Graphiti White Handbag",
+    "description": "Kiara Women Graphiti White Handbag in a white finish, tailored for winter wear and casual styling.",
+    "price": 3299,
+    "gender": "Women",
+    "category": "Bags",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 15,
+    "isAvailable": true,
+    "imageUrl": "/catalog/handbags_women/21510.jpg"
+  },
+  {
+    "name": "Fabindia Women Anusuya Silver Earrings",
+    "description": "Fabindia Women Anusuya Silver Earrings in a silver finish, tailored for winter wear and ethnic styling.",
+    "price": 1149,
+    "gender": "Women",
+    "category": "Earrings",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 12,
+    "isAvailable": true,
+    "imageUrl": "/catalog/earrings_women/35322.jpg"
+  },
+  {
+    "name": "Peter England Men Casual Tan Belt",
+    "description": "Peter England Men Casual Tan Belt in a tan finish, tailored for summer wear and casual styling.",
+    "price": 1449,
+    "gender": "Unisex",
+    "category": "Belts",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 11,
+    "isAvailable": true,
+    "imageUrl": "/catalog/belts_unisex/18806.jpg"
+  },
+  {
+    "name": "Lino Perros Women Weaved Grey Belt",
+    "description": "Lino Perros Women Weaved Grey Belt in a grey finish, tailored for winter wear and casual styling.",
+    "price": 1599,
+    "gender": "Unisex",
+    "category": "Belts",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 8,
+    "isAvailable": true,
+    "imageUrl": "/catalog/belts_unisex/17072.jpg"
+  },
+  {
+    "name": "Lee Women Paula Blue Top Crop Top",
+    "description": "Lee Women Paula Blue Top Crop Top in a blue finish, tailored for summer wear and casual styling.",
+    "price": 1649,
+    "gender": "Women",
+    "category": "Crop Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 6,
+    "isAvailable": true,
+    "imageUrl": "/catalog/crop_tops_women/31782.jpg"
+  },
+  {
+    "name": "s.Oliver Women Stripes Beige Top Crop Top",
+    "description": "s.Oliver Women Stripes Beige Top Crop Top in a beige finish, tailored for fall wear and casual styling.",
+    "price": 1749,
+    "gender": "Women",
+    "category": "Crop Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 21,
+    "isAvailable": true,
+    "imageUrl": "/catalog/crop_tops_women/21174.jpg"
+  },
+  {
+    "name": "Jealous 21 Women Black Jegging",
+    "description": "Jealous 21 Women Black Jegging in a black finish, tailored for fall wear and casual styling.",
+    "price": 2399,
+    "gender": "Women",
+    "category": "Jeans",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "stock": 20,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_women/7193.jpg"
+  },
+  {
+    "name": "Estelle Women Earrings & Pendant Set",
+    "description": "Estelle Women Earrings & Pendant Set in a gold finish, tailored for winter wear and casual styling.",
+    "price": 1999,
+    "gender": "Women",
+    "category": "Necklaces",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 17,
+    "isAvailable": true,
+    "imageUrl": "/catalog/necklaces_women/42614.jpg"
+  },
+  {
+    "name": "Girls' ADIDAS Lavender Hagkok Sports Shoes",
+    "description": "Girls' ADIDAS Lavender Hagkok Sports Shoes in a lavender finish, tailored for summer wear and sports styling.",
+    "price": 2199,
+    "gender": "Women",
+    "category": "Shoes",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 6,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_girls/46086.jpg"
+  },
+  {
+    "name": "Estelle Women Gold Earrings",
+    "description": "Estelle Women Gold Earrings in a gold finish, tailored for winter wear and casual styling.",
+    "price": 1299,
+    "gender": "Women",
+    "category": "Earrings",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 9,
+    "isAvailable": true,
+    "imageUrl": "/catalog/earrings_women/56214.jpg"
+  },
+  {
+    "name": "Jealous 21 Women Uaine Purple Tops Crop Top",
+    "description": "Jealous 21 Women Uaine Purple Tops Crop Top in a purple finish, tailored for fall wear and casual styling.",
+    "price": 799,
+    "gender": "Women",
+    "category": "Crop Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 15,
+    "isAvailable": true,
+    "imageUrl": "/catalog/crop_tops_women/10401.jpg"
+  },
+  {
+    "name": "Tokyo Talkies Women Navy Slim Fit Jeans",
+    "description": "Tokyo Talkies Women Navy Slim Fit Jeans in a navy blue finish, tailored for summer wear and casual styling.",
+    "price": 2599,
+    "gender": "Women",
+    "category": "Jeans",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "stock": 9,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_women/40371.jpg"
+  },
+  {
+    "name": "United Colors of Benetton Women Blue Top Crop Top",
+    "description": "United Colors of Benetton Women Blue Top Crop Top in a blue finish, tailored for summer wear and casual styling.",
+    "price": 899,
+    "gender": "Women",
+    "category": "Crop Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 20,
+    "isAvailable": true,
+    "imageUrl": "/catalog/crop_tops_women/37223.jpg"
+  },
+  {
+    "name": "ONLY Women Black Top Crop Top",
+    "description": "ONLY Women Black Top Crop Top in a black finish, tailored for summer wear and casual styling.",
+    "price": 999,
+    "gender": "Women",
+    "category": "Crop Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 23,
+    "isAvailable": true,
+    "imageUrl": "/catalog/crop_tops_women/32597.jpg"
+  },
+  {
+    "name": "Elle Women Dark Pink Top Crop Top",
+    "description": "Elle Women Dark Pink Top Crop Top in a pink finish, tailored for summer wear and casual styling.",
+    "price": 1149,
+    "gender": "Women",
+    "category": "Crop Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 13,
+    "isAvailable": true,
+    "imageUrl": "/catalog/crop_tops_women/57100.jpg"
+  },
+  {
+    "name": "Girls' Nike Free Run Pink Sports Shoes",
+    "description": "Girls' Nike Free Run Pink Sports Shoes in a pink finish, tailored for summer wear and sports styling.",
+    "price": 2499,
+    "gender": "Women",
+    "category": "Shoes",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 14,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_girls/36137.jpg"
+  },
+  {
+    "name": "Fusion Beats Women White Printed Tunic",
+    "description": "Fusion Beats Women White Printed Tunic in a white finish, tailored for summer wear and casual styling.",
+    "price": 1999,
+    "gender": "Women",
+    "category": "Long Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 22,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_tops_women/46240.jpg"
+  },
+  {
+    "name": "Girls' Inc 5 Brown Heels",
+    "description": "Girls' Inc 5 Brown Heels in a brown finish, tailored for winter wear and casual styling.",
+    "price": 2799,
+    "gender": "Women",
+    "category": "Shoes",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 16,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_girls/13042.jpg"
+  },
+  {
+    "name": "Forever New Women Stone Cream Jacket",
+    "description": "Forever New Women Stone Cream Jacket in a cream finish, tailored for summer wear and casual styling.",
+    "price": 4349,
+    "gender": "Women",
+    "category": "Jackets",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 22,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jackets_women/6889.jpg"
+  },
+  {
+    "name": "Girls' Catwalk Golden Wedges",
+    "description": "Girls' Catwalk Golden Wedges in a gold finish, tailored for winter wear and casual styling.",
+    "price": 3099,
+    "gender": "Women",
+    "category": "Shoes",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 10,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_girls/55657.jpg"
+  },
+  {
+    "name": "United Colors of Benetton Women Solid Purple Top Crop Top",
+    "description": "United Colors of Benetton Women Solid Purple Top Crop Top in a purple finish, tailored for summer wear and casual styling.",
+    "price": 1249,
+    "gender": "Women",
+    "category": "Crop Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 6,
+    "isAvailable": true,
+    "imageUrl": "/catalog/crop_tops_women/19578.jpg"
+  },
+  {
+    "name": "Scullers For Her Women Blue Top Crop Top",
+    "description": "Scullers For Her Women Blue Top Crop Top in a blue finish, tailored for summer wear and casual styling.",
+    "price": 1349,
+    "gender": "Women",
+    "category": "Crop Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 12,
+    "isAvailable": true,
+    "imageUrl": "/catalog/crop_tops_women/27879.jpg"
+  },
+  {
+    "name": "Girls' Rocia Copper Sandals",
+    "description": "Girls' Rocia Copper Sandals in a copper finish, tailored for winter wear and casual styling.",
+    "price": 3399,
+    "gender": "Women",
+    "category": "Shoes",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 12,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_girls/34452.jpg"
+  },
+  {
+    "name": "Lino Perros Men Black Leather Belt",
+    "description": "Lino Perros Men Black Leather Belt in a black finish, tailored for summer wear and casual styling.",
+    "price": 1699,
+    "gender": "Unisex",
+    "category": "Belts",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 13,
+    "isAvailable": true,
+    "imageUrl": "/catalog/belts_unisex/46072.jpg"
+  },
+  {
+    "name": "Girls' Carlton London Wedge Silver Sandal",
+    "description": "Girls' Carlton London Wedge Silver Sandal in a silver finish, tailored for fall wear and casual styling.",
+    "price": 3699,
+    "gender": "Women",
+    "category": "Shoes",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 14,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_girls/2627.jpg"
+  },
+  {
+    "name": "Palm Tree Kids Girls Printed White Tops Crop Top",
+    "description": "Palm Tree Kids Girls Printed White Tops Crop Top in a white finish, tailored for fall wear and casual styling.",
+    "price": 1449,
+    "gender": "Women",
+    "category": "Crop Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 22,
+    "isAvailable": true,
+    "imageUrl": "/catalog/crop_tops_women/13270.jpg"
+  },
+  {
+    "name": "Tokyo Talkies Women Yellow Top Crop Top",
+    "description": "Tokyo Talkies Women Yellow Top Crop Top in a yellow finish, tailored for summer wear and casual styling.",
+    "price": 1599,
+    "gender": "Women",
+    "category": "Crop Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 14,
+    "isAvailable": true,
+    "imageUrl": "/catalog/crop_tops_women/40385.jpg"
+  },
+  {
+    "name": "Sepia Women Printed Magenta Top Crop Top",
+    "description": "Sepia Women Printed Magenta Top Crop Top in a magenta finish, tailored for summer wear and casual styling.",
+    "price": 1699,
+    "gender": "Women",
+    "category": "Crop Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 9,
+    "isAvailable": true,
+    "imageUrl": "/catalog/crop_tops_women/33213.jpg"
+  },
+  {
+    "name": "Arrow Woman Olive Top Crop Top",
+    "description": "Arrow Woman Olive Top Crop Top in a olive finish, tailored for summer wear and casual styling.",
+    "price": 1799,
+    "gender": "Women",
+    "category": "Crop Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 12,
+    "isAvailable": true,
+    "imageUrl": "/catalog/crop_tops_women/39729.jpg"
+  },
+  {
+    "name": "Gini and Jony Girl's Vanya White Polka Dot Kidswear",
+    "description": "Gini and Jony Girl's Vanya White Polka Dot Kidswear in a white finish, tailored for summer wear and casual styling.",
+    "price": 3749,
+    "gender": "Women",
+    "category": "Dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 11,
+    "isAvailable": true,
+    "imageUrl": "/catalog/dresses_women/4988.jpg"
+  },
+  {
+    "name": "Girls' Enroute Casual Black Flats",
+    "description": "Girls' Enroute Casual Black Flats in a black finish, tailored for summer wear and casual styling.",
+    "price": 3999,
+    "gender": "Women",
+    "category": "Shoes",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 13,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_girls/14431.jpg"
+  },
+  {
+    "name": "Lencia Grey Swarovski Pearl Necklace",
+    "description": "Lencia Grey Swarovski Pearl Necklace in a silver finish, tailored for summer wear and casual styling.",
+    "price": 2199,
+    "gender": "Women",
+    "category": "Necklaces",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 18,
+    "isAvailable": true,
+    "imageUrl": "/catalog/necklaces_women/52224.jpg"
+  },
+  {
+    "name": "Wrangler Women White Smocked Top Crop Top",
+    "description": "Wrangler Women White Smocked Top Crop Top in a white finish, tailored for summer wear and casual styling.",
+    "price": 849,
+    "gender": "Women",
+    "category": "Crop Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 13,
+    "isAvailable": true,
+    "imageUrl": "/catalog/crop_tops_women/41401.jpg"
+  },
+  {
+    "name": "Girls' Reebok Charcoal Grey Fuel Techno Sports Shoes",
+    "description": "Girls' Reebok Charcoal Grey Fuel Techno Sports Shoes in a charcoal finish, tailored for summer wear and sports styling.",
+    "price": 4299,
+    "gender": "Women",
+    "category": "Shoes",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 15,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_girls/43356.jpg"
+  },
+  {
+    "name": "109F Women Red & White Striped Tunic",
+    "description": "109F Women Red & White Striped Tunic in a red finish, tailored for summer wear and casual styling.",
+    "price": 2149,
+    "gender": "Women",
+    "category": "Long Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 9,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_tops_women/46278.jpg"
+  },
+  {
+    "name": "Locomotive Men Washed Blue Jeans",
+    "description": "Locomotive Men Washed Blue Jeans in a blue finish, tailored for fall wear and casual styling.",
+    "price": 1999,
+    "gender": "Men",
+    "category": "Jeans",
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "stock": 11,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_men/16508.jpg"
+  },
+  {
+    "name": "Bulchee Men Plain Jeans White Belt",
+    "description": "Bulchee Men Plain Jeans White Belt in a white finish, tailored for summer wear and casual styling.",
+    "price": 1849,
+    "gender": "Unisex",
+    "category": "Belts",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 19,
+    "isAvailable": true,
+    "imageUrl": "/catalog/belts_unisex/27841.jpg"
+  },
+  {
+    "name": "Jealous 21 Women Washed Blue Jeans",
+    "description": "Jealous 21 Women Washed Blue Jeans in a blue finish, tailored for summer wear and casual styling.",
+    "price": 2849,
+    "gender": "Women",
+    "category": "Jeans",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "stock": 8,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_women/26993.jpg"
+  },
+  {
+    "name": "French Connection Women Blue Top Crop Top",
+    "description": "French Connection Women Blue Top Crop Top in a blue finish, tailored for summer wear and casual styling.",
+    "price": 949,
+    "gender": "Women",
+    "category": "Crop Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 11,
+    "isAvailable": true,
+    "imageUrl": "/catalog/crop_tops_women/43538.jpg"
+  },
+  {
+    "name": "Girls' Enroute Casual White Heels",
+    "description": "Girls' Enroute Casual White Heels in a white finish, tailored for summer wear and casual styling.",
+    "price": 1749,
+    "gender": "Women",
+    "category": "Shoes",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 15,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_girls/14409.jpg"
+  },
+  {
+    "name": "Denizen Women Blue Jeans",
+    "description": "Denizen Women Blue Jeans in a blue finish, tailored for summer wear and casual styling.",
+    "price": 3099,
+    "gender": "Women",
+    "category": "Jeans",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "stock": 19,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_women/51499.jpg"
+  },
+  {
+    "name": "Girls' Puma Grace Silver Sandals",
+    "description": "Girls' Puma Grace Silver Sandals in a silver finish, tailored for summer wear and casual styling.",
+    "price": 2049,
+    "gender": "Women",
+    "category": "Shoes",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 18,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shoes_girls/29583.jpg"
+  },
+  {
+    "name": "Jealous 21 Women's Aaren Black Jegging",
+    "description": "Jealous 21 Women's Aaren Black Jegging in a black finish, tailored for fall wear and casual styling.",
+    "price": 3299,
+    "gender": "Women",
+    "category": "Jeans",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "stock": 8,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_women/7709.jpg"
+  },
+  {
+    "name": "Mineral Women Grey Short Skirt",
+    "description": "Mineral Women Grey Short Skirt in a grey finish, tailored for summer wear and casual styling.",
+    "price": 1099,
+    "gender": "Women",
+    "category": "Short Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 19,
+    "isAvailable": true,
+    "imageUrl": "/catalog/short_skirts_women/49654.jpg"
+  },
+  {
+    "name": "Lucera Women Silver Pendant (Silver #4)",
+    "description": "Lucera Women Silver Pendant (Silver #4) in a silver finish, tailored for summer wear and casual styling.",
+    "price": 2399,
+    "gender": "Women",
+    "category": "Necklaces",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 21,
+    "isAvailable": true,
+    "imageUrl": "/catalog/necklaces_women/48786.jpg"
+  },
+  {
+    "name": "Lee Men Blue Chicago Fit Jeans",
+    "description": "Lee Men Blue Chicago Fit Jeans in a blue finish, tailored for summer wear and casual styling.",
+    "price": 2249,
+    "gender": "Men",
+    "category": "Jeans",
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "stock": 21,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_men/11349.jpg"
+  },
+  {
+    "name": "Tonga Women Grey Top Crop Top",
+    "description": "Tonga Women Grey Top Crop Top in a grey finish, tailored for summer wear and casual styling.",
+    "price": 1099,
+    "gender": "Women",
+    "category": "Crop Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 14,
+    "isAvailable": true,
+    "imageUrl": "/catalog/crop_tops_women/58514.jpg"
+  },
+  {
+    "name": "Allen Solly Woman Purple Bangle",
+    "description": "Allen Solly Woman Purple Bangle in a purple finish, tailored for winter wear and casual styling.",
+    "price": 1599,
+    "gender": "Women",
+    "category": "Bracelets",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 19,
+    "isAvailable": true,
+    "imageUrl": "/catalog/bracelets_women/35128.jpg"
+  },
+  {
+    "name": "Sepia Women Pink Top Crop Top",
+    "description": "Sepia Women Pink Top Crop Top in a pink finish, tailored for summer wear and casual styling.",
+    "price": 1199,
+    "gender": "Women",
+    "category": "Crop Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 23,
+    "isAvailable": true,
+    "imageUrl": "/catalog/crop_tops_women/42248.jpg"
+  },
+  {
+    "name": "Lucera Women Silver Pendant (Silver #5)",
+    "description": "Lucera Women Silver Pendant (Silver #5) in a silver finish, tailored for summer wear and casual styling.",
+    "price": 699,
+    "gender": "Women",
+    "category": "Necklaces",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 10,
+    "isAvailable": true,
+    "imageUrl": "/catalog/necklaces_women/48772.jpg"
+  },
+  {
+    "name": "Baggit Women White Capri Taj Belt",
+    "description": "Baggit Women White Capri Taj Belt in a white finish, tailored for summer wear and casual styling.",
+    "price": 799,
+    "gender": "Unisex",
+    "category": "Belts",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 20,
+    "isAvailable": true,
+    "imageUrl": "/catalog/belts_unisex/38405.jpg"
+  },
+  {
+    "name": "Reid & Taylor Men Formal Black Belt",
+    "description": "Reid & Taylor Men Formal Black Belt in a black finish, tailored for summer wear and casual styling.",
+    "price": 899,
+    "gender": "Unisex",
+    "category": "Belts",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 20,
+    "isAvailable": true,
+    "imageUrl": "/catalog/belts_unisex/24866.jpg"
+  },
+  {
+    "name": "Fabindia Silver Earrings",
+    "description": "Fabindia Silver Earrings in a silver finish, tailored for winter wear and casual styling.",
+    "price": 1449,
+    "gender": "Women",
+    "category": "Earrings",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 20,
+    "isAvailable": true,
+    "imageUrl": "/catalog/earrings_women/53108.jpg"
+  },
+  {
+    "name": "Arrow Woman Blue Shirt",
+    "description": "Arrow Woman Blue Shirt in a blue finish, tailored for summer wear and casual styling.",
+    "price": 1999,
+    "gender": "Women",
+    "category": "Shirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 8,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_women/26369.jpg"
+  },
+  {
+    "name": "Peter England Men Party Black Jeans",
+    "description": "Peter England Men Party Black Jeans in a black finish, tailored for summer wear and casual styling.",
+    "price": 2499,
+    "gender": "Men",
+    "category": "Jeans",
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "stock": 12,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_men/39381.jpg"
+  },
+  {
+    "name": "Flying Machine Women Solid Pink Tops Crop Top",
+    "description": "Flying Machine Women Solid Pink Tops Crop Top in a pink finish, tailored for fall wear and casual styling.",
+    "price": 1299,
+    "gender": "Women",
+    "category": "Crop Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 11,
+    "isAvailable": true,
+    "imageUrl": "/catalog/crop_tops_women/14099.jpg"
+  },
+  {
+    "name": "Jealous 21 Women Check Navy Blue Top Crop Top",
+    "description": "Jealous 21 Women Check Navy Blue Top Crop Top in a navy blue finish, tailored for summer wear and casual styling.",
+    "price": 1399,
+    "gender": "Women",
+    "category": "Crop Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 12,
+    "isAvailable": true,
+    "imageUrl": "/catalog/crop_tops_women/26967.jpg"
+  },
+  {
+    "name": "Fossil Women Brown Huarache Weave Belt",
+    "description": "Fossil Women Brown Huarache Weave Belt in a brown finish, tailored for summer wear and casual styling.",
+    "price": 1049,
+    "gender": "Unisex",
+    "category": "Belts",
+    "sizes": [
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 7,
+    "isAvailable": true,
+    "imageUrl": "/catalog/belts_unisex/48124.jpg"
+  },
+  {
+    "name": "United Colors Of Benetton Women Light Winter Grey Tops Long Top",
+    "description": "United Colors Of Benetton Women Light Winter Grey Tops Long Top in a grey finish, tailored for fall wear and casual styling.",
+    "price": 2299,
+    "gender": "Women",
+    "category": "Long Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 12,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_tops_women/11376.jpg"
+  },
+  {
+    "name": "Sepia Women Printed Black & Green Tunic",
+    "description": "Sepia Women Printed Black & Green Tunic in a black finish, tailored for summer wear and casual styling.",
+    "price": 2449,
+    "gender": "Women",
+    "category": "Long Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 19,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_tops_women/33214.jpg"
+  },
+  {
+    "name": "Lencia White Swarovski Pearl Necklace",
+    "description": "Lencia White Swarovski Pearl Necklace in a white finish, tailored for fall wear and casual styling.",
+    "price": 899,
+    "gender": "Women",
+    "category": "Necklaces",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 8,
+    "isAvailable": true,
+    "imageUrl": "/catalog/necklaces_women/52223.jpg"
+  },
+  {
+    "name": "United Colors of Benetton Women Denim Black Jeans",
+    "description": "United Colors of Benetton Women Denim Black Jeans in a black finish, tailored for fall wear and casual styling.",
+    "price": 3549,
+    "gender": "Women",
+    "category": "Jeans",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "stock": 6,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_women/11520.jpg"
+  },
+  {
+    "name": "Tokyo Talkies Women Pink Top Long Top",
+    "description": "Tokyo Talkies Women Pink Top Long Top in a pink finish, tailored for summer wear and casual styling.",
+    "price": 1199,
+    "gender": "Women",
+    "category": "Long Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 8,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_tops_women/40382.jpg"
+  },
+  {
+    "name": "Wrangler Women Stella Green Shirt",
+    "description": "Wrangler Women Stella Green Shirt in a green finish, tailored for summer wear and casual styling.",
+    "price": 2199,
+    "gender": "Women",
+    "category": "Shirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 15,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_women/25527.jpg"
+  },
+  {
+    "name": "Elle Women Green Essentials Top Long Top",
+    "description": "Elle Women Green Essentials Top Long Top in a olive finish, tailored for summer wear and casual styling.",
+    "price": 1349,
+    "gender": "Women",
+    "category": "Long Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 14,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_tops_women/57107.jpg"
+  },
+  {
+    "name": "Fusion Beats Women Dark Pink Tunic",
+    "description": "Fusion Beats Women Dark Pink Tunic in a pink finish, tailored for summer wear and casual styling.",
+    "price": 1499,
+    "gender": "Women",
+    "category": "Long Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 11,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_tops_women/46247.jpg"
+  },
+  {
+    "name": "Scullers For Her Women Fashion Summer Lite Aubergine Tunics Long Top",
+    "description": "Scullers For Her Women Fashion Summer Lite Aubergine Tunics Long Top in a purple finish, tailored for fall wear and casual styling.",
+    "price": 1649,
+    "gender": "Women",
+    "category": "Long Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 23,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_tops_women/7160.jpg"
+  },
+  {
+    "name": "Royal Diadem Set of 2 Golden Bangles",
+    "description": "Royal Diadem Set of 2 Golden Bangles in a gold finish, tailored for summer wear and ethnic styling.",
+    "price": 1749,
+    "gender": "Women",
+    "category": "Bracelets",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 7,
+    "isAvailable": true,
+    "imageUrl": "/catalog/bracelets_women/43735.jpg"
+  },
+  {
+    "name": "Jealous 21 Women Teal Shirt",
+    "description": "Jealous 21 Women Teal Shirt in a teal finish, tailored for summer wear and casual styling.",
+    "price": 2399,
+    "gender": "Women",
+    "category": "Shirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 9,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_women/26958.jpg"
+  },
+  {
+    "name": "Estelle Women Gold Earrings (Gold #4)",
+    "description": "Estelle Women Gold Earrings (Gold #4) in a gold finish, tailored for winter wear and casual styling.",
+    "price": 1599,
+    "gender": "Women",
+    "category": "Earrings",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 14,
+    "isAvailable": true,
+    "imageUrl": "/catalog/earrings_women/56213.jpg"
+  },
+  {
+    "name": "Tokyo Talkies Women Yellow Top Long Top",
+    "description": "Tokyo Talkies Women Yellow Top Long Top in a yellow finish, tailored for summer wear and casual styling.",
+    "price": 1799,
+    "gender": "Women",
+    "category": "Long Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 14,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_tops_women/40376.jpg"
+  },
+  {
+    "name": "United Colors of Benetton Women Solid Grey Dresses",
+    "description": "United Colors of Benetton Women Solid Grey Dresses in a grey finish, tailored for fall wear and casual styling.",
+    "price": 4149,
+    "gender": "Women",
+    "category": "Dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 14,
+    "isAvailable": true,
+    "imageUrl": "/catalog/dresses_women/10406.jpg"
+  },
+  {
+    "name": "United Colors of Benetton Women Purple Shirt",
+    "description": "United Colors of Benetton Women Purple Shirt in a purple finish, tailored for summer wear and casual styling.",
+    "price": 2549,
+    "gender": "Women",
+    "category": "Shirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 18,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_women/37224.jpg"
+  },
+  {
+    "name": "s.Oliver Women Grey Shirt",
+    "description": "s.Oliver Women Grey Shirt in a grey finish, tailored for fall wear and casual styling.",
+    "price": 2749,
+    "gender": "Women",
+    "category": "Shirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 8,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_women/21173.jpg"
+  },
+  {
+    "name": "Jealous 21 Women's BFF Printed White Top Long Top",
+    "description": "Jealous 21 Women's BFF Printed White Top Long Top in a white finish, tailored for fall wear and casual styling.",
+    "price": 1899,
+    "gender": "Women",
+    "category": "Long Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 9,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_tops_women/7194.jpg"
+  },
+  {
+    "name": "Estelle Women Gold Earring & Pendant Set",
+    "description": "Estelle Women Gold Earring & Pendant Set in a gold finish, tailored for winter wear and casual styling.",
+    "price": 1099,
+    "gender": "Women",
+    "category": "Necklaces",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 13,
+    "isAvailable": true,
+    "imageUrl": "/catalog/necklaces_women/42613.jpg"
+  },
+  {
+    "name": "Fabindia Women Anusuya Silver Earrings (Silver #5)",
+    "description": "Fabindia Women Anusuya Silver Earrings (Silver #5) in a silver finish, tailored for winter wear and ethnic styling.",
+    "price": 1749,
+    "gender": "Women",
+    "category": "Earrings",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 9,
+    "isAvailable": true,
+    "imageUrl": "/catalog/earrings_women/35325.jpg"
+  },
+  {
+    "name": "ADIDAS Women Whalf Striper White Top Long Top",
+    "description": "ADIDAS Women Whalf Striper White Top Long Top in a white finish, tailored for fall wear and casual styling.",
+    "price": 2049,
+    "gender": "Women",
+    "category": "Long Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 18,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_tops_women/22392.jpg"
+  },
+  {
+    "name": "Lee Women Katie Navy Blue Top Long Top",
+    "description": "Lee Women Katie Navy Blue Top Long Top in a navy blue finish, tailored for summer wear and casual styling.",
+    "price": 2199,
+    "gender": "Women",
+    "category": "Long Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 18,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_tops_women/31785.jpg"
+  },
+  {
+    "name": "Tonga Women White & Pink Top Long Top",
+    "description": "Tonga Women White & Pink Top Long Top in a white finish, tailored for summer wear and casual styling.",
+    "price": 2349,
+    "gender": "Women",
+    "category": "Long Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 14,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_tops_women/51452.jpg"
+  },
+  {
+    "name": "Arrow Woman Blue Shirt (Blue #7)",
+    "description": "Arrow Woman Blue Shirt (Blue #7) in a blue finish, tailored for summer wear and formal styling.",
+    "price": 2899,
+    "gender": "Women",
+    "category": "Shirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 7,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_women/39727.jpg"
+  },
+  {
+    "name": "ONLY Women Black Top Long Top",
+    "description": "ONLY Women Black Top Long Top in a black finish, tailored for summer wear and casual styling.",
+    "price": 2499,
+    "gender": "Women",
+    "category": "Long Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 10,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_tops_women/32599.jpg"
+  },
+  {
+    "name": "United Colors of Benetton Women White Top Long Top",
+    "description": "United Colors of Benetton Women White Top Long Top in a white finish, tailored for summer wear and casual styling.",
+    "price": 1249,
+    "gender": "Women",
+    "category": "Long Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 22,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_tops_women/19576.jpg"
+  },
+  {
+    "name": "Forever New Women Indigo Wash Blue Jacket",
+    "description": "Forever New Women Indigo Wash Blue Jacket in a blue finish, tailored for summer wear and casual styling.",
+    "price": 4699,
+    "gender": "Women",
+    "category": "Jackets",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 23,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jackets_women/6887.jpg"
+  },
+  {
+    "name": "Scullers For Her Women Printed Navy Blue Shirt",
+    "description": "Scullers For Her Women Printed Navy Blue Shirt in a navy blue finish, tailored for summer wear and casual styling.",
+    "price": 1399,
+    "gender": "Women",
+    "category": "Shirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 22,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_women/27877.jpg"
+  },
+  {
+    "name": "Pitaraa Silver Omelette Thin Bracelet",
+    "description": "Pitaraa Silver Omelette Thin Bracelet in a silver finish, tailored for winter wear and casual styling.",
+    "price": 1899,
+    "gender": "Women",
+    "category": "Bracelets",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 23,
+    "isAvailable": true,
+    "imageUrl": "/catalog/bracelets_women/48320.jpg"
+  },
+  {
+    "name": "Forever New Women's Top Black Dress",
+    "description": "Forever New Women's Top Black Dress in a black finish, tailored for summer wear and casual styling.",
+    "price": 4549,
+    "gender": "Women",
+    "category": "Dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 12,
+    "isAvailable": true,
+    "imageUrl": "/catalog/dresses_women/6873.jpg"
+  },
+  {
+    "name": "Tokyo Talkies Women Blue Top Long Top",
+    "description": "Tokyo Talkies Women Blue Top Long Top in a blue finish, tailored for fall wear and casual styling.",
+    "price": 1399,
+    "gender": "Women",
+    "category": "Long Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 19,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_tops_women/59404.jpg"
+  },
+  {
+    "name": "Jealous 21 Women White Sleeveless Top Long Top",
+    "description": "Jealous 21 Women White Sleeveless Top Long Top in a white finish, tailored for summer wear and casual styling.",
+    "price": 1549,
+    "gender": "Women",
+    "category": "Long Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 23,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_tops_women/3965.jpg"
+  },
+  {
+    "name": "French Connection Women Off White Top Long Top",
+    "description": "French Connection Women Off White Top Long Top in a off white finish, tailored for summer wear and casual styling.",
+    "price": 1699,
+    "gender": "Women",
+    "category": "Long Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 10,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_tops_women/43531.jpg"
+  },
+  {
+    "name": "109F Blue A-Line Dress",
+    "description": "109F Blue A-Line Dress in a blue finish, tailored for summer wear and casual styling.",
+    "price": 4899,
+    "gender": "Women",
+    "category": "Dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 11,
+    "isAvailable": true,
+    "imageUrl": "/catalog/dresses_women/46271.jpg"
+  },
+  {
+    "name": "Royal Diadem Red Earring & Pendant Set",
+    "description": "Royal Diadem Red Earring & Pendant Set in a red finish, tailored for summer wear and casual styling.",
+    "price": 1299,
+    "gender": "Women",
+    "category": "Necklaces",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 8,
+    "isAvailable": true,
+    "imageUrl": "/catalog/necklaces_women/43703.jpg"
+  },
+  {
+    "name": "Elle Women Teal Top Long Top",
+    "description": "Elle Women Teal Top Long Top in a teal finish, tailored for summer wear and casual styling.",
+    "price": 1849,
+    "gender": "Women",
+    "category": "Long Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 23,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_tops_women/57131.jpg"
+  },
+  {
+    "name": "Femella Women Yellow Dress",
+    "description": "Femella Women Yellow Dress in a yellow finish, tailored for fall wear and casual styling.",
+    "price": 5299,
+    "gender": "Women",
+    "category": "Dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 14,
+    "isAvailable": true,
+    "imageUrl": "/catalog/dresses_women/59897.jpg"
+  },
+  {
+    "name": "Lee Women Check Red Shirts",
+    "description": "Lee Women Check Red Shirts in a red finish, tailored for fall wear and casual styling.",
+    "price": 1599,
+    "gender": "Women",
+    "category": "Shirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 18,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_women/11724.jpg"
+  },
+  {
+    "name": "Lee Men Blue Chicago Fit Jeans (Blue #5)",
+    "description": "Lee Men Blue Chicago Fit Jeans (Blue #5) in a blue finish, tailored for summer wear and casual styling.",
+    "price": 2699,
+    "gender": "Men",
+    "category": "Jeans",
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "stock": 18,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_men/11340.jpg"
+  },
+  {
+    "name": "Arrow Woman Beige Top Long Top",
+    "description": "Arrow Woman Beige Top Long Top in a beige finish, tailored for summer wear and casual styling.",
+    "price": 1999,
+    "gender": "Women",
+    "category": "Long Tops",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 19,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_tops_women/39718.jpg"
+  },
+  {
+    "name": "Fabindia Women Anusuya Silver Earrings (Silver #6)",
+    "description": "Fabindia Women Anusuya Silver Earrings (Silver #6) in a silver finish, tailored for winter wear and ethnic styling.",
+    "price": 549,
+    "gender": "Women",
+    "category": "Earrings",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 18,
+    "isAvailable": true,
+    "imageUrl": "/catalog/earrings_women/35313.jpg"
+  },
+  {
+    "name": "Fabindia Silver Drop Earrings",
+    "description": "Fabindia Silver Drop Earrings in a silver finish, tailored for winter wear and casual styling.",
+    "price": 699,
+    "gender": "Women",
+    "category": "Earrings",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 7,
+    "isAvailable": true,
+    "imageUrl": "/catalog/earrings_women/53101.jpg"
+  },
+  {
+    "name": "Deni Yo Men White Jeans",
+    "description": "Deni Yo Men White Jeans in a white finish, tailored for summer wear and casual styling.",
+    "price": 2949,
+    "gender": "Men",
+    "category": "Jeans",
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "stock": 18,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_men/30453.jpg"
+  },
+  {
+    "name": "Peter England Men Black Jeans",
+    "description": "Peter England Men Black Jeans in a black finish, tailored for summer wear and casual styling.",
+    "price": 3199,
+    "gender": "Men",
+    "category": "Jeans",
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "stock": 10,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_men/39388.jpg"
+  },
+  {
+    "name": "Girls' Enroute Teens Brown Sandals",
+    "description": "Girls' Enroute Teens Brown Sandals in a brown finish, tailored for summer wear and casual styling.",
+    "price": 2249,
+    "gender": "Women",
+    "category": "Sandals",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 22,
+    "isAvailable": true,
+    "imageUrl": "/catalog/sandals_girls/35545.jpg"
+  },
+  {
+    "name": "Lucera Women Silver Pendant with Chain",
+    "description": "Lucera Women Silver Pendant with Chain in a silver finish, tailored for summer wear and casual styling.",
+    "price": 1499,
+    "gender": "Women",
+    "category": "Necklaces",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 17,
+    "isAvailable": true,
+    "imageUrl": "/catalog/necklaces_women/48911.jpg"
+  },
+  {
+    "name": "109F Women Multi Coloured Dress",
+    "description": "109F Women Multi Coloured Dress in a multi finish, tailored for summer wear and casual styling.",
+    "price": 1999,
+    "gender": "Women",
+    "category": "Dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 13,
+    "isAvailable": true,
+    "imageUrl": "/catalog/dresses_women/46285.jpg"
+  },
+  {
+    "name": "Estelle Women Earrings",
+    "description": "Estelle Women Earrings in a silver finish, tailored for winter wear and casual styling.",
+    "price": 849,
+    "gender": "Women",
+    "category": "Earrings",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 10,
+    "isAvailable": true,
+    "imageUrl": "/catalog/earrings_women/42625.jpg"
+  },
+  {
+    "name": "s.Oliver Women Printed Black Shirt",
+    "description": "s.Oliver Women Printed Black Shirt in a black finish, tailored for fall wear and casual styling.",
+    "price": 1749,
+    "gender": "Women",
+    "category": "Shirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 10,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_women/21145.jpg"
+  },
+  {
+    "name": "Scullers For Her Blue Shirt",
+    "description": "Scullers For Her Blue Shirt in a blue finish, tailored for summer wear and formal styling.",
+    "price": 1949,
+    "gender": "Women",
+    "category": "Shirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 20,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_women/27884.jpg"
+  },
+  {
+    "name": "Forever New Women Pink Sleeveless Dress",
+    "description": "Forever New Women Pink Sleeveless Dress in a pink finish, tailored for summer wear and casual styling.",
+    "price": 2399,
+    "gender": "Women",
+    "category": "Dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 7,
+    "isAvailable": true,
+    "imageUrl": "/catalog/dresses_women/6874.jpg"
+  },
+  {
+    "name": "Scullers For Her Women White Striped Shirt",
+    "description": "Scullers For Her Women White Striped Shirt in a white finish, tailored for fall wear and smart casual styling.",
+    "price": 2099,
+    "gender": "Women",
+    "category": "Shirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 9,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_women/27870.jpg"
+  },
+  {
+    "name": "French Connection Women Grey Melange Dress",
+    "description": "French Connection Women Grey Melange Dress in a grey melange finish, tailored for summer wear and casual styling.",
+    "price": 2799,
+    "gender": "Women",
+    "category": "Dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 15,
+    "isAvailable": true,
+    "imageUrl": "/catalog/dresses_women/43509.jpg"
+  },
+  {
+    "name": "Rreverie Silver Earrings",
+    "description": "Rreverie Silver Earrings in a silver finish, tailored for fall wear and casual styling.",
+    "price": 949,
+    "gender": "Women",
+    "category": "Earrings",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 13,
+    "isAvailable": true,
+    "imageUrl": "/catalog/earrings_women/58141.jpg"
+  },
+  {
+    "name": "Forever New Women Long Black Jacket",
+    "description": "Forever New Women Long Black Jacket in a black finish, tailored for summer wear and casual styling.",
+    "price": 5099,
+    "gender": "Women",
+    "category": "Jackets",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 19,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jackets_women/6880.jpg"
+  },
+  {
+    "name": "Adrika Green Earrings",
+    "description": "Adrika Green Earrings in a green finish, tailored for summer wear and casual styling.",
+    "price": 1099,
+    "gender": "Women",
+    "category": "Earrings",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 8,
+    "isAvailable": true,
+    "imageUrl": "/catalog/earrings_women/52823.jpg"
+  },
+  {
+    "name": "Femella Women Black Dress",
+    "description": "Femella Women Black Dress in a black finish, tailored for summer wear and casual styling.",
+    "price": 3149,
+    "gender": "Women",
+    "category": "Dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 12,
+    "isAvailable": true,
+    "imageUrl": "/catalog/dresses_women/25971.jpg"
+  },
+  {
+    "name": "Lucera Women Silver Bracelet",
+    "description": "Lucera Women Silver Bracelet in a silver finish, tailored for summer wear and casual styling.",
+    "price": 599,
+    "gender": "Women",
+    "category": "Bracelets",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 21,
+    "isAvailable": true,
+    "imageUrl": "/catalog/bracelets_women/48585.jpg"
+  },
+  {
+    "name": "Pitaraa Silver Omelette Thin Bracelet (Silver #6)",
+    "description": "Pitaraa Silver Omelette Thin Bracelet (Silver #6) in a silver finish, tailored for winter wear and casual styling.",
+    "price": 749,
+    "gender": "Women",
+    "category": "Bracelets",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 9,
+    "isAvailable": true,
+    "imageUrl": "/catalog/bracelets_women/48318.jpg"
+  },
+  {
+    "name": "Enroute Kids Girls Pink Sandals",
+    "description": "Enroute Kids Girls Pink Sandals in a pink finish, tailored for summer wear and casual styling.",
+    "price": 2499,
+    "gender": "Women",
+    "category": "Sandals",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 22,
+    "isAvailable": true,
+    "imageUrl": "/catalog/sandals_girls/35542.jpg"
+  },
+  {
+    "name": "Lucera Women Silver Pendant (Silver #10)",
+    "description": "Lucera Women Silver Pendant (Silver #10) in a silver finish, tailored for summer wear and casual styling.",
+    "price": 1699,
+    "gender": "Women",
+    "category": "Necklaces",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 7,
+    "isAvailable": true,
+    "imageUrl": "/catalog/necklaces_women/48916.jpg"
+  },
+  {
+    "name": "Sepia Women Pink Dress",
+    "description": "Sepia Women Pink Dress in a pink finish, tailored for summer wear and casual styling.",
+    "price": 3549,
+    "gender": "Women",
+    "category": "Dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 15,
+    "isAvailable": true,
+    "imageUrl": "/catalog/dresses_women/33225.jpg"
+  },
+  {
+    "name": "Jealous 21 Women's Abbie Black Jegging",
+    "description": "Jealous 21 Women's Abbie Black Jegging in a black finish, tailored for fall wear and casual styling.",
+    "price": 3799,
+    "gender": "Women",
+    "category": "Jeans",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "stock": 12,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_women/7707.jpg"
+  },
+  {
+    "name": "Denizen Women Navy Blue Jeans",
+    "description": "Denizen Women Navy Blue Jeans in a navy blue finish, tailored for summer wear and casual styling.",
+    "price": 1799,
+    "gender": "Women",
+    "category": "Jeans",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "stock": 11,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_women/51497.jpg"
+  },
+  {
+    "name": "Lucera Women Silver Pendant (Silver #11)",
+    "description": "Lucera Women Silver Pendant (Silver #11) in a silver finish, tailored for summer wear and casual styling.",
+    "price": 1899,
+    "gender": "Women",
+    "category": "Necklaces",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 8,
+    "isAvailable": true,
+    "imageUrl": "/catalog/necklaces_women/48788.jpg"
+  },
+  {
+    "name": "Lee Men Elvira Rinse Blue Chicago Fit Jeans",
+    "description": "Lee Men Elvira Rinse Blue Chicago Fit Jeans in a blue finish, tailored for summer wear and casual styling.",
+    "price": 3399,
+    "gender": "Men",
+    "category": "Jeans",
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "stock": 16,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_men/11347.jpg"
+  },
+  {
+    "name": "Locomotive Men Washed Blue Jeans (Blue #9)",
+    "description": "Locomotive Men Washed Blue Jeans (Blue #9) in a blue finish, tailored for fall wear and casual styling.",
+    "price": 3649,
+    "gender": "Men",
+    "category": "Jeans",
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "stock": 12,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_men/16506.jpg"
+  },
+  {
+    "name": "Scullers For Her Women Rivited Check Black Shirts",
+    "description": "Scullers For Her Women Rivited Check Black Shirts in a black finish, tailored for fall wear and casual styling.",
+    "price": 2299,
+    "gender": "Women",
+    "category": "Shirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 11,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_women/7151.jpg"
+  },
+  {
+    "name": "Royal Diadem Green Earring & Pendant Set",
+    "description": "Royal Diadem Green Earring & Pendant Set in a green finish, tailored for summer wear and casual styling.",
+    "price": 2099,
+    "gender": "Women",
+    "category": "Necklaces",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 21,
+    "isAvailable": true,
+    "imageUrl": "/catalog/necklaces_women/43704.jpg"
+  },
+  {
+    "name": "Palm Tree Kids Boy Washed Blue Jeans",
+    "description": "Palm Tree Kids Boy Washed Blue Jeans in a blue finish, tailored for fall wear and casual styling.",
+    "price": 3899,
+    "gender": "Men",
+    "category": "Jeans",
+    "sizes": [
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "stock": 13,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_men/13246.jpg"
+  },
+  {
+    "name": "Femella Women White Printed Shirt",
+    "description": "Femella Women White Printed Shirt in a white finish, tailored for summer wear and casual styling.",
+    "price": 2449,
+    "gender": "Women",
+    "category": "Shirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 16,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_women/54979.jpg"
+  },
+  {
+    "name": "Arrow Woman Tyra Purple Shirt",
+    "description": "Arrow Woman Tyra Purple Shirt in a purple finish, tailored for fall wear and casual styling.",
+    "price": 2649,
+    "gender": "Women",
+    "category": "Shirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 20,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_women/18890.jpg"
+  },
+  {
+    "name": "Gini and Jony Girl's Delma Blue Kidswear Short Skirt",
+    "description": "Gini and Jony Girl's Delma Blue Kidswear Short Skirt in a blue finish, tailored for summer wear and casual styling.",
+    "price": 1249,
+    "gender": "Women",
+    "category": "Short Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 12,
+    "isAvailable": true,
+    "imageUrl": "/catalog/short_skirts_women/5004.jpg"
+  },
+  {
+    "name": "United Colors of Benetton Women Solid Purple Shirt",
+    "description": "United Colors of Benetton Women Solid Purple Shirt in a purple finish, tailored for summer wear and casual styling.",
+    "price": 2799,
+    "gender": "Women",
+    "category": "Shirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 15,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_women/19728.jpg"
+  },
+  {
+    "name": "Lee Women Navy Blue Roxy Fit Jeans",
+    "description": "Lee Women Navy Blue Roxy Fit Jeans in a navy blue finish, tailored for summer wear and casual styling.",
+    "price": 2049,
+    "gender": "Women",
+    "category": "Jeans",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "stock": 6,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_women/50949.jpg"
+  },
+  {
+    "name": "French Connection Women White & Blue Striped Dress",
+    "description": "French Connection Women White & Blue Striped Dress in a white finish, tailored for summer wear and casual styling.",
+    "price": 3949,
+    "gender": "Women",
+    "category": "Dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 18,
+    "isAvailable": true,
+    "imageUrl": "/catalog/dresses_women/48525.jpg"
+  },
+  {
+    "name": "Latin Quarters Women & White Black Dress",
+    "description": "Latin Quarters Women & White Black Dress in a black finish, tailored for fall wear and casual styling.",
+    "price": 4349,
+    "gender": "Women",
+    "category": "Dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 23,
+    "isAvailable": true,
+    "imageUrl": "/catalog/dresses_women/57995.jpg"
+  },
+  {
+    "name": "Latin Quarters Women Pink & Black Printed Dress",
+    "description": "Latin Quarters Women Pink & Black Printed Dress in a pink finish, tailored for fall wear and casual styling.",
+    "price": 4699,
+    "gender": "Women",
+    "category": "Dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 21,
+    "isAvailable": true,
+    "imageUrl": "/catalog/dresses_women/38838.jpg"
+  },
+  {
+    "name": "Girls' Enroute Teens Orange Sandals",
+    "description": "Girls' Enroute Teens Orange Sandals in a orange finish, tailored for summer wear and casual styling.",
+    "price": 2699,
+    "gender": "Women",
+    "category": "Sandals",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 12,
+    "isAvailable": true,
+    "imageUrl": "/catalog/sandals_girls/35529.jpg"
+  },
+  {
+    "name": "Rreverie Women Silver Pendant",
+    "description": "Rreverie Women Silver Pendant in a silver finish, tailored for fall wear and casual styling.",
+    "price": 2299,
+    "gender": "Women",
+    "category": "Necklaces",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 17,
+    "isAvailable": true,
+    "imageUrl": "/catalog/necklaces_women/58115.jpg"
+  },
+  {
+    "name": "Jealous 21 Women Washed Blue Jeans (Blue #11)",
+    "description": "Jealous 21 Women Washed Blue Jeans (Blue #11) in a blue finish, tailored for summer wear and casual styling.",
+    "price": 2249,
+    "gender": "Women",
+    "category": "Jeans",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "stock": 18,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_women/27018.jpg"
+  },
+  {
+    "name": "Mineral Cream Dress",
+    "description": "Mineral Cream Dress in a cream finish, tailored for summer wear and casual styling.",
+    "price": 5099,
+    "gender": "Women",
+    "category": "Dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 17,
+    "isAvailable": true,
+    "imageUrl": "/catalog/dresses_women/49631.jpg"
+  },
+  {
+    "name": "Royal Diadem Set of 2 White Bangles",
+    "description": "Royal Diadem Set of 2 White Bangles in a white finish, tailored for fall wear and casual styling.",
+    "price": 899,
+    "gender": "Women",
+    "category": "Bracelets",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 23,
+    "isAvailable": true,
+    "imageUrl": "/catalog/bracelets_women/43757.jpg"
+  },
+  {
+    "name": "Jealous 21 Women Navy Blue Jeans",
+    "description": "Jealous 21 Women Navy Blue Jeans in a navy blue finish, tailored for summer wear and casual styling.",
+    "price": 2499,
+    "gender": "Women",
+    "category": "Jeans",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "stock": 23,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_women/27020.jpg"
+  },
+  {
+    "name": "Arrow Woman Solid Green Dress",
+    "description": "Arrow Woman Solid Green Dress in a green finish, tailored for fall wear and casual styling.",
+    "price": 5499,
+    "gender": "Women",
+    "category": "Dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 12,
+    "isAvailable": true,
+    "imageUrl": "/catalog/dresses_women/18897.jpg"
+  },
+  {
+    "name": "Palm Tree Girls Sp Jace Sko White Short Skirt",
+    "description": "Palm Tree Girls Sp Jace Sko White Short Skirt in a white finish, tailored for summer wear and casual styling.",
+    "price": 1399,
+    "gender": "Women",
+    "category": "Short Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 7,
+    "isAvailable": true,
+    "imageUrl": "/catalog/short_skirts_women/10000.jpg"
+  },
+  {
+    "name": "Wrangler Women Blue Molly Jeans",
+    "description": "Wrangler Women Blue Molly Jeans in a blue finish, tailored for fall wear and casual styling.",
+    "price": 2749,
+    "gender": "Women",
+    "category": "Jeans",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "stock": 20,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_women/51602.jpg"
+  },
+  {
+    "name": "Spykar Women Ep Jeans Blue Jeans",
+    "description": "Spykar Women Ep Jeans Blue Jeans in a blue finish, tailored for fall wear and casual styling.",
+    "price": 2949,
+    "gender": "Women",
+    "category": "Jeans",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "stock": 12,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_women/12333.jpg"
+  },
+  {
+    "name": "Mineral Blue & White Short Skirt",
+    "description": "Mineral Blue & White Short Skirt in a blue finish, tailored for summer wear and casual styling.",
+    "price": 1549,
+    "gender": "Women",
+    "category": "Short Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 10,
+    "isAvailable": true,
+    "imageUrl": "/catalog/short_skirts_women/49636.jpg"
+  },
+  {
+    "name": "Latin Quarters Women Purple Shirt",
+    "description": "Latin Quarters Women Purple Shirt in a purple finish, tailored for fall wear and casual styling.",
+    "price": 2999,
+    "gender": "Women",
+    "category": "Shirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 14,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_women/57992.jpg"
+  },
+  {
+    "name": "Spykar Women Liana Blue Jeans",
+    "description": "Spykar Women Liana Blue Jeans in a blue finish, tailored for summer wear and casual styling.",
+    "price": 3199,
+    "gender": "Women",
+    "category": "Jeans",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "stock": 6,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_women/36732.jpg"
+  },
+  {
+    "name": "Arrow Woman Grey Shirt",
+    "description": "Arrow Woman Grey Shirt in a grey finish, tailored for summer wear and formal styling.",
+    "price": 1499,
+    "gender": "Women",
+    "category": "Shirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 13,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_women/32392.jpg"
+  },
+  {
+    "name": "Fabindia Women Anusuya Silver Pendant",
+    "description": "Fabindia Women Anusuya Silver Pendant in a silver finish, tailored for winter wear and ethnic styling.",
+    "price": 2499,
+    "gender": "Women",
+    "category": "Necklaces",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 18,
+    "isAvailable": true,
+    "imageUrl": "/catalog/necklaces_women/31725.jpg"
+  },
+  {
+    "name": "United Colors of Benetton Women Pink Shirt",
+    "description": "United Colors of Benetton Women Pink Shirt in a pink finish, tailored for summer wear and casual styling.",
+    "price": 1649,
+    "gender": "Women",
+    "category": "Shirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 21,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_women/43305.jpg"
+  },
+  {
+    "name": "Doodle Kids Girl Printed White Dress",
+    "description": "Doodle Kids Girl Printed White Dress in a white finish, tailored for summer wear and casual styling.",
+    "price": 2199,
+    "gender": "Women",
+    "category": "Dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 8,
+    "isAvailable": true,
+    "imageUrl": "/catalog/dresses_women/27224.jpg"
+  },
+  {
+    "name": "Wrangler Women Felt Grey Sweater",
+    "description": "Wrangler Women Felt Grey Sweater in a red finish, tailored for fall wear and casual styling.",
+    "price": 5449,
+    "gender": "Women",
+    "category": "Jackets",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 19,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jackets_women/20233.jpg"
+  },
+  {
+    "name": "Jealous 21 Women Washed Blue Jeans (Blue #16)",
+    "description": "Jealous 21 Women Washed Blue Jeans (Blue #16) in a blue finish, tailored for summer wear and casual styling.",
+    "price": 3449,
+    "gender": "Women",
+    "category": "Jeans",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "stock": 13,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_women/27016.jpg"
+  },
+  {
+    "name": "UCB Women's Sleeveless Off White Dress",
+    "description": "UCB Women's Sleeveless Off White Dress in a white finish, tailored for summer wear and casual styling.",
+    "price": 2599,
+    "gender": "Women",
+    "category": "Dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 19,
+    "isAvailable": true,
+    "imageUrl": "/catalog/dresses_women/7306.jpg"
+  },
+  {
+    "name": "Latin Quarters Women Blue Dress",
+    "description": "Latin Quarters Women Blue Dress in a blue finish, tailored for summer wear and casual styling.",
+    "price": 2949,
+    "gender": "Women",
+    "category": "Dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 16,
+    "isAvailable": true,
+    "imageUrl": "/catalog/dresses_women/38836.jpg"
+  },
+  {
+    "name": "United Colors of Benetton Women Washed Blue Jeans",
+    "description": "United Colors of Benetton Women Washed Blue Jeans in a blue finish, tailored for summer wear and casual styling.",
+    "price": 3649,
+    "gender": "Women",
+    "category": "Jeans",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "stock": 18,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_women/29178.jpg"
+  },
+  {
+    "name": "Femella Golden Necklace",
+    "description": "Femella Golden Necklace in a gold finish, tailored for summer wear and casual styling.",
+    "price": 799,
+    "gender": "Women",
+    "category": "Necklaces",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 6,
+    "isAvailable": true,
+    "imageUrl": "/catalog/necklaces_women/54174.jpg"
+  },
+  {
+    "name": "Lee Womens Blue Jeggings",
+    "description": "Lee Womens Blue Jeggings in a blue finish, tailored for summer wear and casual styling.",
+    "price": 3899,
+    "gender": "Women",
+    "category": "Jeans",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "stock": 10,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_women/50947.jpg"
+  },
+  {
+    "name": "United Colors of Benetton Women Solid Black Shirt",
+    "description": "United Colors of Benetton Women Solid Black Shirt in a black finish, tailored for summer wear and casual styling.",
+    "price": 1849,
+    "gender": "Women",
+    "category": "Shirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 7,
+    "isAvailable": true,
+    "imageUrl": "/catalog/shirts_women/19726.jpg"
+  },
+  {
+    "name": "United Colors of Benetton Women Solid Black Jacket",
+    "description": "United Colors of Benetton Women Solid Black Jacket in a black finish, tailored for fall wear and casual styling.",
+    "price": 5799,
+    "gender": "Women",
+    "category": "Jackets",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 13,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jackets_women/19342.jpg"
+  },
+  {
+    "name": "Pitaraa Silver Fish Scale Necklace",
+    "description": "Pitaraa Silver Fish Scale Necklace in a silver finish, tailored for fall wear and casual styling.",
+    "price": 999,
+    "gender": "Women",
+    "category": "Necklaces",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 9,
+    "isAvailable": true,
+    "imageUrl": "/catalog/necklaces_women/48342.jpg"
+  },
+  {
+    "name": "Femella Blue Necklace",
+    "description": "Femella Blue Necklace in a blue finish, tailored for fall wear and casual styling.",
+    "price": 1199,
+    "gender": "Women",
+    "category": "Necklaces",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 11,
+    "isAvailable": true,
+    "imageUrl": "/catalog/necklaces_women/54173.jpg"
+  },
+  {
+    "name": "Estelle Women Gold Pendant with Chain",
+    "description": "Estelle Women Gold Pendant with Chain in a gold finish, tailored for winter wear and casual styling.",
+    "price": 1399,
+    "gender": "Women",
+    "category": "Necklaces",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 21,
+    "isAvailable": true,
+    "imageUrl": "/catalog/necklaces_women/46026.jpg"
+  },
+  {
+    "name": "Doodle Kids Girl Printed Blue Dress",
+    "description": "Doodle Kids Girl Printed Blue Dress in a blue finish, tailored for summer wear and casual styling.",
+    "price": 3349,
+    "gender": "Women",
+    "category": "Dresses",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 16,
+    "isAvailable": true,
+    "imageUrl": "/catalog/dresses_women/27223.jpg"
+  },
+  {
+    "name": "Pitaraa Golden Nugget Long Necklace",
+    "description": "Pitaraa Golden Nugget Long Necklace in a gold finish, tailored for fall wear and casual styling.",
+    "price": 1599,
+    "gender": "Women",
+    "category": "Necklaces",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 21,
+    "isAvailable": true,
+    "imageUrl": "/catalog/necklaces_women/48345.jpg"
+  },
+  {
+    "name": "Spykar Women Washed Blue Jeans",
+    "description": "Spykar Women Washed Blue Jeans in a blue finish, tailored for fall wear and casual styling.",
+    "price": 1899,
+    "gender": "Women",
+    "category": "Jeans",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "stock": 21,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_women/12759.jpg"
+  },
+  {
+    "name": "Barbie Purple Girls Slippers",
+    "description": "Barbie Purple Girls Slippers in a purple finish, tailored for winter wear and casual styling.",
+    "price": 2949,
+    "gender": "Women",
+    "category": "Sandals",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 10,
+    "isAvailable": true,
+    "imageUrl": "/catalog/sandals_girls/46846.jpg"
+  },
+  {
+    "name": "Jealous 21 Women Stripes Red Sweater",
+    "description": "Jealous 21 Women Stripes Red Sweater in a red finish, tailored for fall wear and casual styling.",
+    "price": 2699,
+    "gender": "Women",
+    "category": "Jackets",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 8,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jackets_women/18200.jpg"
+  },
+  {
+    "name": "Lucera Women Black & Silver Bracelet",
+    "description": "Lucera Women Black & Silver Bracelet in a black finish, tailored for summer wear and casual styling.",
+    "price": 1049,
+    "gender": "Women",
+    "category": "Bracelets",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 15,
+    "isAvailable": true,
+    "imageUrl": "/catalog/bracelets_women/48570.jpg"
+  },
+  {
+    "name": "Lotto Women Cathy Pink Jacket",
+    "description": "Lotto Women Cathy Pink Jacket in a pink finish, tailored for fall wear and casual styling.",
+    "price": 3049,
+    "gender": "Women",
+    "category": "Jackets",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 10,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jackets_women/8785.jpg"
+  },
+  {
+    "name": "Allen Solly Woman Silver Necklace",
+    "description": "Allen Solly Woman Silver Necklace in a silver finish, tailored for fall wear and casual styling.",
+    "price": 1799,
+    "gender": "Women",
+    "category": "Necklaces",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 9,
+    "isAvailable": true,
+    "imageUrl": "/catalog/necklaces_women/35118.jpg"
+  },
+  {
+    "name": "Girls' Enroute Teens Black Sandals",
+    "description": "Girls' Enroute Teens Black Sandals in a black finish, tailored for summer wear and casual styling.",
+    "price": 3199,
+    "gender": "Women",
+    "category": "Sandals",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 14,
+    "isAvailable": true,
+    "imageUrl": "/catalog/sandals_girls/35543.jpg"
+  },
+  {
+    "name": "Pitaraa Golden Omelette Thin Bracelet",
+    "description": "Pitaraa Golden Omelette Thin Bracelet in a gold finish, tailored for winter wear and casual styling.",
+    "price": 1199,
+    "gender": "Women",
+    "category": "Bracelets",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 19,
+    "isAvailable": true,
+    "imageUrl": "/catalog/bracelets_women/48319.jpg"
+  },
+  {
+    "name": "United Colors of Benetton Women Grey Sweater",
+    "description": "United Colors of Benetton Women Grey Sweater in a grey finish, tailored for summer wear and casual styling.",
+    "price": 3449,
+    "gender": "Women",
+    "category": "Jackets",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 15,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jackets_women/20091.jpg"
+  },
+  {
+    "name": "Girls' Puma Grey Techno Ind Sandals",
+    "description": "Girls' Puma Grey Techno Ind Sandals in a grey finish, tailored for fall wear and casual styling.",
+    "price": 1199,
+    "gender": "Women",
+    "category": "Sandals",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 7,
+    "isAvailable": true,
+    "imageUrl": "/catalog/sandals_girls/43957.jpg"
+  },
+  {
+    "name": "Forever New Women Puff Sleeve Tux Black Jacket",
+    "description": "Forever New Women Puff Sleeve Tux Black Jacket in a black finish, tailored for summer wear and casual styling.",
+    "price": 3799,
+    "gender": "Women",
+    "category": "Jackets",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 7,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jackets_women/6886.jpg"
+  },
+  {
+    "name": "Allen Solly Woman Red Bangle",
+    "description": "Allen Solly Woman Red Bangle in a red finish, tailored for winter wear and casual styling.",
+    "price": 1399,
+    "gender": "Women",
+    "category": "Bracelets",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 8,
+    "isAvailable": true,
+    "imageUrl": "/catalog/bracelets_women/35129.jpg"
+  },
+  {
+    "name": "Jealous 21 Women Washed Light Blue Jeans",
+    "description": "Jealous 21 Women Washed Light Blue Jeans in a blue finish, tailored for summer wear and casual styling.",
+    "price": 2149,
+    "gender": "Women",
+    "category": "Jeans",
+    "sizes": [
+      "26",
+      "28",
+      "30",
+      "32",
+      "34"
+    ],
+    "stock": 19,
+    "isAvailable": true,
+    "imageUrl": "/catalog/jeans_women/26992.jpg"
+  },
+  {
+    "name": "Mineral Pink & Green Short Skirt",
+    "description": "Mineral Pink & Green Short Skirt in a pink finish, tailored for summer wear and casual styling.",
+    "price": 1699,
+    "gender": "Women",
+    "category": "Short Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 14,
+    "isAvailable": true,
+    "imageUrl": "/catalog/short_skirts_women/49655.jpg"
+  },
+  {
+    "name": "ONLY Women Pink Short Skirt",
+    "description": "ONLY Women Pink Short Skirt in a pink finish, tailored for summer wear and casual styling.",
+    "price": 1799,
+    "gender": "Women",
+    "category": "Short Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 17,
+    "isAvailable": true,
+    "imageUrl": "/catalog/short_skirts_women/32591.jpg"
+  },
+  {
+    "name": "Royal Diadem Set of 4 Golden Bangles",
+    "description": "Royal Diadem Set of 4 Golden Bangles in a gold finish, tailored for summer wear and casual styling.",
+    "price": 1549,
+    "gender": "Women",
+    "category": "Bracelets",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 12,
+    "isAvailable": true,
+    "imageUrl": "/catalog/bracelets_women/43734.jpg"
+  },
+  {
+    "name": "Gini and Jony Girl's Vanida Blue Dungree Kidswear Short Skirt",
+    "description": "Gini and Jony Girl's Vanida Blue Dungree Kidswear Short Skirt in a blue finish, tailored for summer wear and casual styling.",
+    "price": 1949,
+    "gender": "Women",
+    "category": "Short Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 6,
+    "isAvailable": true,
+    "imageUrl": "/catalog/short_skirts_women/4929.jpg"
+  },
+  {
+    "name": "Adrika Women Yellow Bangle",
+    "description": "Adrika Women Yellow Bangle in a yellow finish, tailored for winter wear and casual styling.",
+    "price": 1699,
+    "gender": "Women",
+    "category": "Bracelets",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 9,
+    "isAvailable": true,
+    "imageUrl": "/catalog/bracelets_women/46212.jpg"
+  },
+  {
+    "name": "Palm Tree Kids Girls Sp Jema Skt Blue Short Skirt",
+    "description": "Palm Tree Kids Girls Sp Jema Skt Blue Short Skirt in a blue finish, tailored for summer wear and casual styling.",
+    "price": 2099,
+    "gender": "Women",
+    "category": "Short Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 23,
+    "isAvailable": true,
+    "imageUrl": "/catalog/short_skirts_women/10001.jpg"
+  },
+  {
+    "name": "Royal Diadem Set of 2 Golden Bangles (Gold #13)",
+    "description": "Royal Diadem Set of 2 Golden Bangles (Gold #13) in a gold finish, tailored for summer wear and ethnic styling.",
+    "price": 1849,
+    "gender": "Women",
+    "category": "Bracelets",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 22,
+    "isAvailable": true,
+    "imageUrl": "/catalog/bracelets_women/43756.jpg"
+  },
+  {
+    "name": "Gini and Jony Girl's Glinda Red Kidswear Short Skirt",
+    "description": "Gini and Jony Girl's Glinda Red Kidswear Short Skirt in a red finish, tailored for summer wear and casual styling.",
+    "price": 2249,
+    "gender": "Women",
+    "category": "Short Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 16,
+    "isAvailable": true,
+    "imageUrl": "/catalog/short_skirts_women/5005.jpg"
+  },
+  {
+    "name": "Royal Diadem Set of 2 Golden Bangles (Gold #14)",
+    "description": "Royal Diadem Set of 2 Golden Bangles (Gold #14) in a gold finish, tailored for summer wear and casual styling.",
+    "price": 1999,
+    "gender": "Women",
+    "category": "Bracelets",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 20,
+    "isAvailable": true,
+    "imageUrl": "/catalog/bracelets_women/43751.jpg"
+  },
+  {
+    "name": "Palm Tree Kids Girl Sp Jace Sko Green Short Skirt",
+    "description": "Palm Tree Kids Girl Sp Jace Sko Green Short Skirt in a green finish, tailored for summer wear and casual styling.",
+    "price": 2399,
+    "gender": "Women",
+    "category": "Short Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 10,
+    "isAvailable": true,
+    "imageUrl": "/catalog/short_skirts_women/11260.jpg"
+  },
+  {
+    "name": "Forever New Women Cappuccino Cream Short Skirt",
+    "description": "Forever New Women Cappuccino Cream Short Skirt in a cream finish, tailored for fall wear and casual styling.",
+    "price": 1149,
+    "gender": "Women",
+    "category": "Short Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 21,
+    "isAvailable": true,
+    "imageUrl": "/catalog/short_skirts_women/8496.jpg"
+  },
+  {
+    "name": "French Connection Women Black Short Skirt",
+    "description": "French Connection Women Black Short Skirt in a black finish, tailored for winter wear and casual styling.",
+    "price": 1299,
+    "gender": "Women",
+    "category": "Short Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 7,
+    "isAvailable": true,
+    "imageUrl": "/catalog/short_skirts_women/48493.jpg"
+  },
+  {
+    "name": "Fabindia Women Printed Black Ghera Short Skirt",
+    "description": "Fabindia Women Printed Black Ghera Short Skirt in a black finish, tailored for summer wear and ethnic styling.",
+    "price": 1449,
+    "gender": "Women",
+    "category": "Short Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 10,
+    "isAvailable": true,
+    "imageUrl": "/catalog/short_skirts_women/30925.jpg"
+  },
+  {
+    "name": "Crocs Girls Pink Clogs",
+    "description": "Crocs Girls Pink Clogs in a pink finish, tailored for summer wear and casual styling.",
+    "price": 1449,
+    "gender": "Women",
+    "category": "Sandals",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 8,
+    "isAvailable": true,
+    "imageUrl": "/catalog/sandals_girls/6353.jpg"
+  },
+  {
+    "name": "Fabindia Women Printed Rust Short Skirt",
+    "description": "Fabindia Women Printed Rust Short Skirt in a rust finish, tailored for summer wear and ethnic styling.",
+    "price": 1599,
+    "gender": "Women",
+    "category": "Short Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 10,
+    "isAvailable": true,
+    "imageUrl": "/catalog/short_skirts_women/30922.jpg"
+  },
+  {
+    "name": "Forever New Women Coral Check Grey Short Skirt",
+    "description": "Forever New Women Coral Check Grey Short Skirt in a grey finish, tailored for fall wear and casual styling.",
+    "price": 1749,
+    "gender": "Women",
+    "category": "Short Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 17,
+    "isAvailable": true,
+    "imageUrl": "/catalog/short_skirts_women/8498.jpg"
+  },
+  {
+    "name": "Elle Women Yellow Short Skirt",
+    "description": "Elle Women Yellow Short Skirt in a yellow finish, tailored for summer wear and casual styling.",
+    "price": 1899,
+    "gender": "Women",
+    "category": "Short Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 9,
+    "isAvailable": true,
+    "imageUrl": "/catalog/short_skirts_women/57087.jpg"
+  },
+  {
+    "name": "Nike Women Running Black  with Capris Short Skirt",
+    "description": "Nike Women Running Black  with Capris Short Skirt in a black finish, tailored for summer wear and sports styling.",
+    "price": 2049,
+    "gender": "Women",
+    "category": "Short Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 18,
+    "isAvailable": true,
+    "imageUrl": "/catalog/short_skirts_women/31605.jpg"
+  },
+  {
+    "name": "Estelle Women Gold Bracelet",
+    "description": "Estelle Women Gold Bracelet in a gold finish, tailored for winter wear and casual styling.",
+    "price": 699,
+    "gender": "Women",
+    "category": "Bracelets",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 14,
+    "isAvailable": true,
+    "imageUrl": "/catalog/bracelets_women/59780.jpg"
+  },
+  {
+    "name": "Gini and Jony Kids Girls Solid Red Short Skirt",
+    "description": "Gini and Jony Kids Girls Solid Red Short Skirt in a red finish, tailored for fall wear and casual styling.",
+    "price": 2199,
+    "gender": "Women",
+    "category": "Short Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 8,
+    "isAvailable": true,
+    "imageUrl": "/catalog/short_skirts_women/13304.jpg"
+  },
+  {
+    "name": "Arrow Woman Printed Brown Short Skirt",
+    "description": "Arrow Woman Printed Brown Short Skirt in a brown finish, tailored for fall wear and casual styling.",
+    "price": 2349,
+    "gender": "Women",
+    "category": "Short Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "stock": 18,
+    "isAvailable": true,
+    "imageUrl": "/catalog/short_skirts_women/18711.jpg"
+  },
+  {
+    "name": "Elle Women Blue Long Skirt",
+    "description": "Elle Women Blue Long Skirt in a navy blue finish, tailored for summer wear and casual styling.",
+    "price": 2999,
+    "gender": "Women",
+    "category": "Long Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 17,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_skirts_women/57089.jpg"
+  },
+  {
+    "name": "Fabindia Women Printed Mustard Long Skirt",
+    "description": "Fabindia Women Printed Mustard Long Skirt in a mustard finish, tailored for summer wear and ethnic styling.",
+    "price": 3199,
+    "gender": "Women",
+    "category": "Long Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 8,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_skirts_women/30923.jpg"
+  },
+  {
+    "name": "Warner Bros Kids Girls TJ Playlogs Pink Sandals",
+    "description": "Warner Bros Kids Girls TJ Playlogs Pink Sandals in a pink finish, tailored for fall wear and casual styling.",
+    "price": 1649,
+    "gender": "Women",
+    "category": "Sandals",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 23,
+    "isAvailable": true,
+    "imageUrl": "/catalog/sandals_girls/15869.jpg"
+  },
+  {
+    "name": "Forever New Women Blossom Pink Printed Long Skirt",
+    "description": "Forever New Women Blossom Pink Printed Long Skirt in a pink finish, tailored for fall wear and casual styling.",
+    "price": 1599,
+    "gender": "Women",
+    "category": "Long Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 15,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_skirts_women/8499.jpg"
+  },
+  {
+    "name": "Fabindia Women Printed Beige Ghera Long Skirt",
+    "description": "Fabindia Women Printed Beige Ghera Long Skirt in a beige finish, tailored for summer wear and ethnic styling.",
+    "price": 1799,
+    "gender": "Women",
+    "category": "Long Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 15,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_skirts_women/30924.jpg"
+  },
+  {
+    "name": "Forever New Women Cameo  Cream Long Skirt",
+    "description": "Forever New Women Cameo  Cream Long Skirt in a cream finish, tailored for fall wear and casual styling.",
+    "price": 1999,
+    "gender": "Women",
+    "category": "Long Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 19,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_skirts_women/8497.jpg"
+  },
+  {
+    "name": "Doodle Kids Girl Printed Grey Long Skirt",
+    "description": "Doodle Kids Girl Printed Grey Long Skirt in a grey finish, tailored for summer wear and casual styling.",
+    "price": 2149,
+    "gender": "Women",
+    "category": "Long Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 22,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_skirts_women/27199.jpg"
+  },
+  {
+    "name": "Nike Women's Border Pink Long Skirt",
+    "description": "Nike Women's Border Pink Long Skirt in a pink finish, tailored for summer wear and sports styling.",
+    "price": 2349,
+    "gender": "Women",
+    "category": "Long Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 22,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_skirts_women/6532.jpg"
+  },
+  {
+    "name": "Warner Bros Kids Girls TW Flower Flops Blue Slippers",
+    "description": "Warner Bros Kids Girls TW Flower Flops Blue Slippers in a blue finish, tailored for winter wear and casual styling.",
+    "price": 1899,
+    "gender": "Women",
+    "category": "Sandals",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 15,
+    "isAvailable": true,
+    "imageUrl": "/catalog/sandals_girls/15894.jpg"
+  },
+  {
+    "name": "Nike Women Tennis Black Long Skirt",
+    "description": "Nike Women Tennis Black Long Skirt in a black finish, tailored for summer wear and sports styling.",
+    "price": 2549,
+    "gender": "Women",
+    "category": "Long Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 17,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_skirts_women/31454.jpg"
+  },
+  {
+    "name": "Ant Kids Check Blue Long Skirt",
+    "description": "Ant Kids Check Blue Long Skirt in a blue finish, tailored for fall wear and casual styling.",
+    "price": 2749,
+    "gender": "Women",
+    "category": "Long Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 8,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_skirts_women/12848.jpg"
+  },
+  {
+    "name": "Elle Women Teal Long Skirt",
+    "description": "Elle Women Teal Long Skirt in a teal finish, tailored for summer wear and casual styling.",
+    "price": 2899,
+    "gender": "Women",
+    "category": "Long Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 7,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_skirts_women/57088.jpg"
+  },
+  {
+    "name": "Arrow Woman Printed Tan Long Skirt",
+    "description": "Arrow Woman Printed Tan Long Skirt in a tan finish, tailored for fall wear and casual styling.",
+    "price": 3099,
+    "gender": "Women",
+    "category": "Long Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 8,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_skirts_women/18710.jpg"
+  },
+  {
+    "name": "Estelle Women Gold Bracelet (Gold #16)",
+    "description": "Estelle Women Gold Bracelet (Gold #16) in a gold finish, tailored for winter wear and casual styling.",
+    "price": 849,
+    "gender": "Women",
+    "category": "Bracelets",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 17,
+    "isAvailable": true,
+    "imageUrl": "/catalog/bracelets_women/56198.jpg"
+  },
+  {
+    "name": "Elle Women Pink Vintage Long Skirt",
+    "description": "Elle Women Pink Vintage Long Skirt in a pink finish, tailored for summer wear and casual styling.",
+    "price": 3299,
+    "gender": "Women",
+    "category": "Long Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 11,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_skirts_women/57086.jpg"
+  },
+  {
+    "name": "Doodle Kids Girl Washed Blue Long Skirt",
+    "description": "Doodle Kids Girl Washed Blue Long Skirt in a blue finish, tailored for summer wear and casual styling.",
+    "price": 1699,
+    "gender": "Women",
+    "category": "Long Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 16,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_skirts_women/33508.jpg"
+  },
+  {
+    "name": "Estelle Women Gold Bracelet (Gold #17)",
+    "description": "Estelle Women Gold Bracelet (Gold #17) in a gold finish, tailored for winter wear and casual styling.",
+    "price": 999,
+    "gender": "Women",
+    "category": "Bracelets",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 21,
+    "isAvailable": true,
+    "imageUrl": "/catalog/bracelets_women/59781.jpg"
+  },
+  {
+    "name": "Estelle Women Gold Bracelet (Gold #18)",
+    "description": "Estelle Women Gold Bracelet (Gold #18) in a gold finish, tailored for winter wear and casual styling.",
+    "price": 1149,
+    "gender": "Women",
+    "category": "Bracelets",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 18,
+    "isAvailable": true,
+    "imageUrl": "/catalog/bracelets_women/59775.jpg"
+  },
+  {
+    "name": "Lucera Silver Bangle",
+    "description": "Lucera Silver Bangle in a silver finish, tailored for summer wear and casual styling.",
+    "price": 1299,
+    "gender": "Women",
+    "category": "Bracelets",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 16,
+    "isAvailable": true,
+    "imageUrl": "/catalog/bracelets_women/59554.jpg"
+  },
+  {
+    "name": "Ant Kids Pleated Black Long Skirt",
+    "description": "Ant Kids Pleated Black Long Skirt in a black finish, tailored for fall wear and casual styling.",
+    "price": 1899,
+    "gender": "Women",
+    "category": "Long Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 14,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_skirts_women/12839.jpg"
+  },
+  {
+    "name": "Lucera Silver Bracelet",
+    "description": "Lucera Silver Bracelet in a silver finish, tailored for summer wear and casual styling.",
+    "price": 1449,
+    "gender": "Women",
+    "category": "Bracelets",
+    "sizes": [
+      "One Size"
+    ],
+    "stock": 18,
+    "isAvailable": true,
+    "imageUrl": "/catalog/bracelets_women/59553.jpg"
+  },
+  {
+    "name": "Elle Women Off White Long Skirt",
+    "description": "Elle Women Off White Long Skirt in a off white finish, tailored for summer wear and casual styling.",
+    "price": 2049,
+    "gender": "Women",
+    "category": "Long Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 8,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_skirts_women/57092.jpg"
+  },
+  {
+    "name": "Palm Tree Women Washed Blue Long Skirt",
+    "description": "Palm Tree Women Washed Blue Long Skirt in a blue finish, tailored for fall wear and casual styling.",
+    "price": 2249,
+    "gender": "Women",
+    "category": "Long Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 11,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_skirts_women/13514.jpg"
+  },
+  {
+    "name": "Warner Bros Kids Girls TW Big Facelog Pink Sandals",
+    "description": "Warner Bros Kids Girls TW Big Facelog Pink Sandals in a pink finish, tailored for winter wear and casual styling.",
+    "price": 2149,
+    "gender": "Women",
+    "category": "Sandals",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 13,
+    "isAvailable": true,
+    "imageUrl": "/catalog/sandals_girls/15889.jpg"
+  },
+  {
+    "name": "Jealous 21 Women Navy Blue Long Skirt",
+    "description": "Jealous 21 Women Navy Blue Long Skirt in a navy blue finish, tailored for summer wear and casual styling.",
+    "price": 2449,
+    "gender": "Women",
+    "category": "Long Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 7,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_skirts_women/26863.jpg"
+  },
+  {
+    "name": "Warner Bros Kids Girls TW Big Facelog Blue Sandals",
+    "description": "Warner Bros Kids Girls TW Big Facelog Blue Sandals in a blue finish, tailored for fall wear and casual styling.",
+    "price": 2349,
+    "gender": "Women",
+    "category": "Sandals",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 14,
+    "isAvailable": true,
+    "imageUrl": "/catalog/sandals_girls/15887.jpg"
+  },
+  {
+    "name": "Fabindia Women Red Long Skirt",
+    "description": "Fabindia Women Red Long Skirt in a red finish, tailored for summer wear and ethnic styling.",
+    "price": 2649,
+    "gender": "Women",
+    "category": "Long Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 17,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_skirts_women/32252.jpg"
+  },
+  {
+    "name": "Crocs Kids Girl's Keeley Bubblegum Fuchsia Kidswear",
+    "description": "Crocs Kids Girl's Keeley Bubblegum Fuchsia Kidswear in a pink finish, tailored for summer wear and casual styling.",
+    "price": 2599,
+    "gender": "Women",
+    "category": "Sandals",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 6,
+    "isAvailable": true,
+    "imageUrl": "/catalog/sandals_girls/3834.jpg"
+  },
+  {
+    "name": "Warner Bros Kids Girls TW Big Facelog Green Sandals",
+    "description": "Warner Bros Kids Girls TW Big Facelog Green Sandals in a green finish, tailored for fall wear and casual styling.",
+    "price": 2849,
+    "gender": "Women",
+    "category": "Sandals",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 21,
+    "isAvailable": true,
+    "imageUrl": "/catalog/sandals_girls/15888.jpg"
+  },
+  {
+    "name": "Girls' Enroute Teens Orange Sandals (Orange #15)",
+    "description": "Girls' Enroute Teens Orange Sandals (Orange #15) in a orange finish, tailored for summer wear and casual styling.",
+    "price": 3049,
+    "gender": "Women",
+    "category": "Sandals",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 15,
+    "isAvailable": true,
+    "imageUrl": "/catalog/sandals_girls/35535.jpg"
+  },
+  {
+    "name": "Femella Women Black Long Skirt",
+    "description": "Femella Women Black Long Skirt in a black finish, tailored for summer wear and casual styling.",
+    "price": 2849,
+    "gender": "Women",
+    "category": "Long Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 16,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_skirts_women/25930.jpg"
+  },
+  {
+    "name": "Barbie Girls Purple Slippers",
+    "description": "Barbie Girls Purple Slippers in a purple finish, tailored for fall wear and casual styling.",
+    "price": 3299,
+    "gender": "Women",
+    "category": "Sandals",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 18,
+    "isAvailable": true,
+    "imageUrl": "/catalog/sandals_girls/46839.jpg"
+  },
+  {
+    "name": "Crocs Kids Girl's Casual Blue Sandals",
+    "description": "Crocs Kids Girl's Casual Blue Sandals in a blue finish, tailored for fall wear and casual styling.",
+    "price": 1299,
+    "gender": "Women",
+    "category": "Sandals",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 13,
+    "isAvailable": true,
+    "imageUrl": "/catalog/sandals_girls/12523.jpg"
+  },
+  {
+    "name": "Girls' Enroute Teens Pink Sandals",
+    "description": "Girls' Enroute Teens Pink Sandals in a pink finish, tailored for summer wear and casual styling.",
+    "price": 1549,
+    "gender": "Women",
+    "category": "Sandals",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 14,
+    "isAvailable": true,
+    "imageUrl": "/catalog/sandals_girls/35561.jpg"
+  },
+  {
+    "name": "Forever New Women's Animal Stroke Print Black Long Skirt",
+    "description": "Forever New Women's Animal Stroke Print Black Long Skirt in a black finish, tailored for summer wear and casual styling.",
+    "price": 2999,
+    "gender": "Women",
+    "category": "Long Skirts",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 8,
+    "isAvailable": true,
+    "imageUrl": "/catalog/long_skirts_women/6857.jpg"
+  },
+  {
+    "name": "Girls' Cobblerz Brown Sandals",
+    "description": "Girls' Cobblerz Brown Sandals in a brown finish, tailored for summer wear and smart casual styling.",
+    "price": 1799,
+    "gender": "Women",
+    "category": "Sandals",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 7,
+    "isAvailable": true,
+    "imageUrl": "/catalog/sandals_girls/33697.jpg"
+  },
+  {
+    "name": "Girls' Enroute Teens White Sandals",
+    "description": "Girls' Enroute Teens White Sandals in a white finish, tailored for summer wear and casual styling.",
+    "price": 1999,
+    "gender": "Women",
+    "category": "Sandals",
+    "sizes": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "stock": 19,
+    "isAvailable": true,
+    "imageUrl": "/catalog/sandals_girls/35560.jpg"
+  }
+]
