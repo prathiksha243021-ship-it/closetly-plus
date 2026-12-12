@@ -38,6 +38,8 @@ function describeMongoFailure(error) {
 
 function getAppAndStore() {
   const mongodbUri = process.env.MONGODB_URI || ''
+  const geminiApiKey = String(process.env.GEMINI_API_KEY || '').trim()
+  const geminiModel = String(process.env.GEMINI_MODEL || DEFAULT_GEMINI_MODEL).trim() || DEFAULT_GEMINI_MODEL
   if (cachedApp && cachedStore && cachedUri === mongodbUri) {
     return { app: cachedApp, store: cachedStore }
   }
@@ -51,8 +53,8 @@ function getAppAndStore() {
   cachedStore.ready.catch(() => {})
 
   cachedApp = createApp({
-    apiKey: process.env.GEMINI_API_KEY || '',
-    model: process.env.GEMINI_MODEL || DEFAULT_GEMINI_MODEL,
+    apiKey: geminiApiKey,
+    model: geminiModel,
     visionAnalyzer: analyzeImages,
     visionSelector: selectBestOutfitWithVision,
     completeLookRecommender: recommendCompleteLookWithVision,

@@ -1032,10 +1032,16 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
     }
   })
 
+  const visionNotConfiguredMessage = (feature = 'Photo recognition') => (
+    process.env.VERCEL
+      ? `${feature} is not configured. Add GEMINI_API_KEY in Vercel Project Settings -> Environment Variables and redeploy.`
+      : `${feature} is not configured. Add GEMINI_API_KEY to the backend .env file and restart Closetly Plus.`
+  )
+
   app.post('/api/vision/analyze', requireAuth, analysisLimiter, async (request, response) => {
     if (!apiKey || typeof visionAnalyzer !== 'function') {
       response.status(503).json({
-        error: 'Photo recognition is not configured. Add GEMINI_API_KEY to the backend .env file and restart Closetly Plus.',
+        error: visionNotConfiguredMessage('Photo recognition'),
         code: 'VISION_NOT_CONFIGURED',
       })
       return
@@ -1071,7 +1077,7 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
   app.post('/api/vision/select-best-outfit', requireAuth, analysisLimiter, async (request, response) => {
     if (!apiKey || typeof visionSelector !== 'function') {
       response.status(503).json({
-        error: 'Visual AI outfit selection is not configured. Add GEMINI_API_KEY to the backend .env file and restart Closetly Plus.',
+        error: visionNotConfiguredMessage('Visual AI outfit selection'),
         code: 'VISION_NOT_CONFIGURED',
       })
       return
@@ -1131,7 +1137,7 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
   app.post('/api/vision/complete-look', requireAuth, analysisLimiter, async (request, response) => {
     if (!apiKey || typeof completeLookRecommender !== 'function') {
       response.status(503).json({
-        error: 'Visual AI Complete Your Look is not configured.',
+        error: visionNotConfiguredMessage('Visual AI Complete Your Look'),
         code: 'VISION_NOT_CONFIGURED',
       })
       return
