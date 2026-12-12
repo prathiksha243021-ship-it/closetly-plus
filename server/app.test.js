@@ -273,7 +273,9 @@ test('select-best-outfit validates signatures, requires top and pant, and return
 
 test('handles proxy X-Forwarded-For headers and Vercel API handler routing cleanly', async () => {
   const prevUri = process.env.MONGODB_URI
+  const prevVercel = process.env.VERCEL
   delete process.env.MONGODB_URI
+  delete process.env.VERCEL
   const server = http.createServer(handler)
   server.listen(0)
   await once(server, 'listening')
@@ -292,6 +294,21 @@ test('handles proxy X-Forwarded-For headers and Vercel API handler routing clean
     assert.equal(missingDbRes.status, 503)
     const missingDbBody = await missingDbRes.json()
     assert.equal(missingDbBody.code, 'DATABASE_NOT_CONFIGURED')
+
+    process.env.VERCEL = '1'
+    process.env.MONGODB_URI = 'mongodb://localhost:27017/'
+    const localhostDbRes = await fetch(`${baseUrl}/api/auth/register`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'X-Forwarded-For': '203.0.113.42',
+      },
+      body: JSON.stringify({ name: 'Pranav', email: 'pranav@example.com', password: 'Password123!', gender: 'Men' }),
+    })
+    assert.equal(localhostDbRes.status, 503)
+    const localhostDbBody = await localhostDbRes.json()
+    assert.equal(localhostDbBody.code, 'DATABASE_LOCALHOST_UNREACHABLE')
+    delete process.env.VERCEL
 
     const testDbName = `closetly_vercel_test_${Date.now()}`
     process.env.MONGODB_URI = `mongodb://localhost:27017/${testDbName}`
@@ -315,6 +332,8 @@ test('handles proxy X-Forwarded-For headers and Vercel API handler routing clean
   } finally {
     if (prevUri === undefined) delete process.env.MONGODB_URI
     else process.env.MONGODB_URI = prevUri
+    if (prevVercel === undefined) delete process.env.VERCEL
+    else process.env.VERCEL = prevVercel
     server.closeAllConnections()
     await new Promise((resolve, reject) => server.close((error) => (error ? reject(error) : resolve())))
     await closeCachedStore()

@@ -104,7 +104,7 @@ export function createStore({
   seedInitialProducts = true,
 } = {}) {
   fs.mkdirSync(uploadsDir, { recursive: true })
-  const client = new MongoClient(mongodbUri, { serverSelectionTimeoutMS: 8000 })
+  const client = new MongoClient(mongodbUri, { serverSelectionTimeoutMS: 8000, maxPoolSize: 5 })
   let db
   let closed = false
   const resolvedDbName = resolveDbName(mongodbUri, dbName)
@@ -132,10 +132,13 @@ export function createStore({
       let products
       try { products = JSON.parse(fs.readFileSync(CATALOG_SEED_PATH, 'utf8')) } catch { products = [] }
       const collection = db.collection('products')
-      for (const product of products) {
-        if (await collection.findOne({ name: product.name })) continue
-        const now = nowIso()
-        await collection.insertOne({ _id: id(), ...product, createdAt: now, updatedAt: now })
+      const existingNames = new Set((await collection.find({}, { projection: { name: 1 } }).toArray()).map((row) => row.name))
+      const now = nowIso()
+      const toInsert = products
+        .filter((product) => !existingNames.has(product.name))
+        .map((product) => ({ _id: id(), ...product, createdAt: now, updatedAt: now }))
+      if (toInsert.length) {
+        await collection.insertMany(toInsert, { ordered: false })
       }
       await db.collection('app_meta').updateOne({ _id: 'initial_catalogue_v4_320_seeded' }, { $set: { value: '1' } }, { upsert: true })
     }
@@ -440,7 +443,7 @@ export function createStore({
       await c('contact_messages').insertOne(entry); return { id: entry._id, name: entry.name, email: entry.email, subject: entry.subject, message: entry.message, createdAt: entry.createdAt }
     },
     async dropDatabase() { await ready; await db.dropDatabase() },
-    async close() { if (closed) return; closed = true; await ready; await client.close() },
+    async close() { if (closed) return; closed = true; try { await ready } catch { /* ignore failed init on close */ } finally { await client.close() } },
   }
   const wrapped = { uploadsDir, ready, dbName: resolvedDbName }
   for (const [name, method] of Object.entries(methods)) {

@@ -17,6 +17,25 @@ function sendJson(response, statusCode, payload) {
   response.end(JSON.stringify(payload))
 }
 
+function isLocalhostMongoUri(uri) {
+  return /^mongodb(?:\+srv)?:\/\/(?:[^@/]+@)?(?:localhost|127\.0\.0\.1|\[::1\]|::1)(?::\d+)?(?:[/?]|$)/i.test(String(uri || '').trim())
+}
+
+function describeMongoFailure(error) {
+  const rawMessage = String(error?.message || '')
+  const lower = rawMessage.toLowerCase()
+  if (lower.includes('authentication failed') || lower.includes('bad auth') || error?.code === 8000 || error?.code === 18) {
+    return 'MongoDB authentication failed. Verify the username and URL-encoded password in MONGODB_URI.'
+  }
+  if (lower.includes('enotfound') || lower.includes('querysrv')) {
+    return 'MongoDB host could not be resolved. Check the cluster hostname in MONGODB_URI.'
+  }
+  if (lower.includes('econnrefused') || lower.includes('timed out') || lower.includes('server selection')) {
+    return 'Could not reach MongoDB from Vercel. Verify MONGODB_URI and allow 0.0.0.0/0 in MongoDB Atlas Network Access.'
+  }
+  return 'Database connection failed. Verify MONGODB_URI in Vercel Environment Variables and allow network access from Vercel.'
+}
+
 function getAppAndStore() {
   const mongodbUri = process.env.MONGODB_URI || ''
   if (cachedApp && cachedStore && cachedUri === mongodbUri) {
@@ -49,7 +68,7 @@ export async function closeCachedStore() {
   cachedStore = null
   cachedApp = null
   cachedUri = ''
-  await storeToClose.close()
+  await storeToClose.close().catch(() => {})
 }
 
 export default async function handler(request, response) {
@@ -58,8 +77,9 @@ export default async function handler(request, response) {
   }
 
   const isHealthCheck = (request.url || '').split('?')[0] === '/api/health'
+  const mongodbUri = String(process.env.MONGODB_URI || '').trim()
 
-  if (!process.env.MONGODB_URI) {
+  if (!mongodbUri) {
     if (isHealthCheck) {
       sendJson(response, 200, {
         status: 'ok',
@@ -76,6 +96,14 @@ export default async function handler(request, response) {
     return
   }
 
+  if (process.env.VERCEL && isLocalhostMongoUri(mongodbUri) && !isHealthCheck) {
+    sendJson(response, 503, {
+      error: 'Vercel cannot connect to mongodb://localhost:27017/. Set MONGODB_URI in Vercel Environment Variables to a cloud MongoDB URI (such as MongoDB Atlas) and redeploy.',
+      code: 'DATABASE_LOCALHOST_UNREACHABLE',
+    })
+    return
+  }
+
   const { app, store } = getAppAndStore()
 
   if (!isHealthCheck) {
@@ -83,8 +111,9 @@ export default async function handler(request, response) {
       await store.ready
     } catch (error) {
       console.error('MongoDB connection failed in Vercel handler:', error?.message || error)
+      await closeCachedStore()
       sendJson(response, 503, {
-        error: 'Database connection failed. Verify MONGODB_URI in Vercel Environment Variables and allow network access from Vercel.',
+        error: describeMongoFailure(error),
         code: 'DATABASE_UNAVAILABLE',
       })
       return
