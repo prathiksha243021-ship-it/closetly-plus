@@ -13,7 +13,7 @@
       "destination": "/api/index.js"
     },
     {
-      "source": "/(.*)",
+      "source": "/((?!api(?:/|$)|catalog/|dashboard/|assets/|[^/]+\\.[^/]+$).*)",
       "destination": "/index.html"
     }
   ]
