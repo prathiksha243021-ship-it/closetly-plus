@@ -1,36 +1,8 @@
 import { useCallback, useEffect, useState } from 'react'
 import { AuthContext, useAuth } from './useAuth.js'
+import { apiJson } from './api.js'
 
 const USER_GENDERS = ['Women', 'Men', 'Prefer not to say']
-
-async function apiJson(url, options = {}) {
-  let response
-  try {
-    response = await fetch(url, {
-      credentials: 'include',
-      ...options,
-      headers: {
-        ...(options.body instanceof FormData ? {} : { 'Content-Type': 'application/json' }),
-        ...(options.headers || {}),
-      },
-    })
-  } catch {
-    throw new Error('The server could not be reached. Please make sure the app is running and try again.')
-  }
-  let data
-  try {
-    data = await response.json()
-  } catch {
-    data = {}
-  }
-  if (!response.ok) {
-    const error = new Error(data.error || 'Request failed. Please try again.')
-    error.status = response.status
-    error.code = data.code
-    throw error
-  }
-  return data
-}
 
 export function PasswordField({
   id,
