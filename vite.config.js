@@ -7,14 +7,15 @@ const projectRoot = path.dirname(fileURLToPath(import.meta.url))
 
 export default defineConfig(({ mode }) => {
   const { PORT } = loadEnv(mode, projectRoot, 'PORT')
+  const apiTarget = `http://localhost:${PORT || '3001'}`
+  const proxy = {
+    '/api': apiTarget,
+    '/uploads': apiTarget,
+  }
 
   return {
     plugins: [react()],
-    server: {
-      proxy: {
-        '/api': `http://localhost:${PORT || '3001'}`,
-        '/uploads': `http://localhost:${PORT || '3001'}`,
-      },
-    },
+    server: { proxy },
+    preview: { proxy },
   }
 })
