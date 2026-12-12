@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict'
 import { once } from 'node:events'
+import http from 'node:http'
 import test from 'node:test'
+import handler, { closeCachedStore } from '../api/[...path].js'
 import { createApp } from './app.js'
 
 const pngSignature = Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a])
@@ -267,4 +269,54 @@ test('select-best-outfit validates signatures, requires top and pant, and return
     assert.equal(result.combinedLabel, 'Top 2 + Pant 2')
     assert.equal(result.comparedCount, 6)
   })
+})
+
+test('handles proxy X-Forwarded-For headers and Vercel API handler routing cleanly', async () => {
+  const prevUri = process.env.MONGODB_URI
+  delete process.env.MONGODB_URI
+  const server = http.createServer(handler)
+  server.listen(0)
+  await once(server, 'listening')
+  const { port } = server.address()
+  const baseUrl = `http://127.0.0.1:${port}`
+
+  try {
+    const missingDbRes = await fetch(`${baseUrl}/api/auth/register`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'X-Forwarded-For': '203.0.113.42',
+      },
+      body: JSON.stringify({ name: 'Pranav', email: 'pranav@example.com', password: 'Password123!', gender: 'Men' }),
+    })
+    assert.equal(missingDbRes.status, 503)
+    const missingDbBody = await missingDbRes.json()
+    assert.equal(missingDbBody.code, 'DATABASE_NOT_CONFIGURED')
+
+    const testDbName = `closetly_vercel_test_${Date.now()}`
+    process.env.MONGODB_URI = `mongodb://localhost:27017/${testDbName}`
+
+    const registerRes = await fetch(`${baseUrl}/api/auth/register`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'X-Forwarded-For': '203.0.113.42',
+      },
+      body: JSON.stringify({ name: 'Pranav', email: 'pranav@example.com', password: 'Password123!', gender: 'Men' }),
+    })
+    assert.equal(registerRes.status, 201)
+    const registerBody = await registerRes.json()
+    assert.equal(registerBody.user.email, 'pranav@example.com')
+
+    const { createStore } = await import('./db.js')
+    const cleanupStore = createStore({ dbName: testDbName, seedInitialProducts: false })
+    await cleanupStore.dropDatabase()
+    await cleanupStore.close()
+  } finally {
+    if (prevUri === undefined) delete process.env.MONGODB_URI
+    else process.env.MONGODB_URI = prevUri
+    server.closeAllConnections()
+    await new Promise((resolve, reject) => server.close((error) => (error ? reject(error) : resolve())))
+    await closeCachedStore()
+  }
 })

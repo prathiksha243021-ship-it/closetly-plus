@@ -1,12 +1,15 @@
 import bcrypt from 'bcryptjs'
 import crypto from 'node:crypto'
 import fs from 'node:fs'
+import os from 'node:os'
 import path from 'node:path'
 import { MongoClient } from 'mongodb'
 import { fileURLToPath } from 'node:url'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const DEFAULT_UPLOADS_DIR = path.join(__dirname, 'uploads')
+const DEFAULT_UPLOADS_DIR = process.env.VERCEL
+  ? path.join(os.tmpdir(), 'closetly-uploads')
+  : path.join(__dirname, 'uploads')
 const CATALOG_SEED_PATH = path.join(__dirname, 'catalog-seed.json')
 const DEFAULT_MONGODB_URI = 'mongodb://localhost:27017/'
 const DEFAULT_DB_NAME = 'closetly_plus'
@@ -101,7 +104,7 @@ export function createStore({
   seedInitialProducts = true,
 } = {}) {
   fs.mkdirSync(uploadsDir, { recursive: true })
-  const client = new MongoClient(mongodbUri)
+  const client = new MongoClient(mongodbUri, { serverSelectionTimeoutMS: 8000 })
   let db
   let closed = false
   const resolvedDbName = resolveDbName(mongodbUri, dbName)

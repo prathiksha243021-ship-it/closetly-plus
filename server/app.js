@@ -407,6 +407,7 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
   }
 
   app.disable('x-powered-by')
+  app.set('trust proxy', 1)
   app.use(helmet({
     contentSecurityPolicy: {
       directives: {
@@ -418,6 +419,12 @@ export function createApp({ apiKey = '', model = DEFAULT_GEMINI_MODEL, visionAna
       },
     },
   }))
+  app.use((request, _response, next) => {
+    if (request.readableEnded && request.body !== undefined) {
+      request._body = true
+    }
+    next()
+  })
   app.use(express.json({ limit: '1mb' }))
   app.use(async (request, _response, next) => {
     const cookies = parseCookies(request.headers.cookie)
