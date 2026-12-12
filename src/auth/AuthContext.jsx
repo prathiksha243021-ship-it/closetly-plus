@@ -4,14 +4,19 @@ import { AuthContext, useAuth } from './useAuth.js'
 const USER_GENDERS = ['Women', 'Men', 'Prefer not to say']
 
 async function apiJson(url, options = {}) {
-  const response = await fetch(url, {
-    credentials: 'include',
-    ...options,
-    headers: {
-      ...(options.body instanceof FormData ? {} : { 'Content-Type': 'application/json' }),
-      ...(options.headers || {}),
-    },
-  })
+  let response
+  try {
+    response = await fetch(url, {
+      credentials: 'include',
+      ...options,
+      headers: {
+        ...(options.body instanceof FormData ? {} : { 'Content-Type': 'application/json' }),
+        ...(options.headers || {}),
+      },
+    })
+  } catch {
+    throw new Error('The server could not be reached. Please make sure the app is running and try again.')
+  }
   let data
   try {
     data = await response.json()
